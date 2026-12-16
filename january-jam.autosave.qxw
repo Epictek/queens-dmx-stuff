@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE Workspace>
-<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="SDESK">
+<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="VC">
  <Creator>
   <Name>Q Light Controller Plus</Name>
   <Version>5.3.0</Version>
@@ -8,11 +8,11 @@
  </Creator>
  <Engine>
   <InputOutputMap>
-   <BeatGenerator BeatType="Internal" BPM="107"/>
+   <BeatGenerator BeatType="Internal" BPM="54"/>
    <NetworkServer Type="Native" AutoStart="False" Name="QLC+_C0A80067" Password=""/>
    <Universe Name="Universe 1" ID="0">
-    <Output Plugin="ArtNet" Name="127.0.0.1" UID="" Line="0">
-     <PluginParameters UniverseChannels="407"/>
+    <Output Plugin="ArtNet" Name="192.168.0.104" UID="" Line="2">
+     <PluginParameters UniverseChannels="407" outputUni="1"/>
     </Output>
    </Universe>
    <Universe Name="Universe 2" ID="1"/>
@@ -243,7 +243,7 @@
     <StartOffset>0</StartOffset>
    </Fixture>
    <PropagationMode>Parallel</PropagationMode>
-   <Speed FadeIn="0" FadeOut="0" Duration="10666"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="12666"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <Algorithm>Circle</Algorithm>
@@ -341,7 +341,7 @@
    <Property Name="frequency" Value="2"/>
   </Function>
   <Function ID="10" Type="Scene" Name="HOUSE">
-   <Speed FadeIn="423" FadeOut="423" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="4">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="10">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
@@ -355,7 +355,7 @@
    <FixtureVal ID="3">2,54,3,0,4,0,5,255,6,200,7,0,8,0</FixtureVal>
   </Function>
   <Function ID="11" Type="Scene" Name="CHANGEOVER">
-   <Speed FadeIn="423" FadeOut="423" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="4">0,60,1,0,2,20,3,180,4,0,5,0</FixtureVal>
    <FixtureVal ID="10">0,60,1,0,2,20,3,180,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,60,1,0,2,20,3,180,4,0,5,0</FixtureVal>
@@ -369,7 +369,7 @@
    <FixtureVal ID="3">2,35,3,0,4,0,5,0,6,200,7,0,8,0</FixtureVal>
   </Function>
   <Function ID="12" Type="Scene" Name="MC / HOST">
-   <Speed FadeIn="423" FadeOut="423" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="4">0,190,1,255,2,190,3,130,4,0,5,0</FixtureVal>
    <FixtureVal ID="10">0,190,1,255,2,190,3,130,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,190,1,255,2,190,3,130,4,0,5,0</FixtureVal>
@@ -383,7 +383,7 @@
    <FixtureVal ID="3">2,0,3,0,4,0,5,230,6,120,7,0,8,0</FixtureVal>
   </Function>
   <Function ID="13" Type="Scene" Name="ACOUSTIC">
-   <Speed FadeIn="423" FadeOut="423" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="4">0,150,1,255,2,120,3,10,4,0,5,0</FixtureVal>
    <FixtureVal ID="10">0,150,1,255,2,120,3,10,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,150,1,255,2,120,3,10,4,0,5,0</FixtureVal>
@@ -397,35 +397,35 @@
    <FixtureVal ID="3">2,55,3,0,4,0,5,255,6,200,7,0,8,0</FixtureVal>
   </Function>
   <Function ID="14" Type="Scene" Name="COLOUR CHILL">
-   <Speed FadeIn="423" FadeOut="423" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="4">0,160,1,220,2,0,3,200,4,0,5,0</FixtureVal>
-   <FixtureVal ID="10">0,160,1,220,2,0,3,200,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,160,1,0,2,140,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,160,1,220,2,0,3,200,4,0,5,0</FixtureVal>
-   <FixtureVal ID="12">0,160,1,220,2,0,3,200,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,160,1,0,2,140,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="13">0,160,1,220,2,0,3,200,4,0,5,0</FixtureVal>
    <FixtureVal ID="5">0,160,1,0,2,140,3,255,4,0,5,0</FixtureVal>
-   <FixtureVal ID="14">0,160,1,0,2,140,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,160,1,220,2,0,3,200,4,0,5,0</FixtureVal>
    <FixtureVal ID="0">2,65,3,0,4,0,5,210,6,220,7,0,8,0</FixtureVal>
    <FixtureVal ID="1">2,65,3,0,4,0,5,210,6,220,7,0,8,0</FixtureVal>
    <FixtureVal ID="2">2,65,3,0,4,0,5,210,6,220,7,0,8,0</FixtureVal>
    <FixtureVal ID="3">2,65,3,0,4,0,5,210,6,220,7,0,8,0</FixtureVal>
   </Function>
   <Function ID="15" Type="Scene" Name="PARTY">
-   <Speed FadeIn="423" FadeOut="423" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="4">0,200,1,255,2,0,3,120,4,0,5,0</FixtureVal>
-   <FixtureVal ID="10">0,200,1,255,2,0,3,120,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,200,1,130,2,0,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,200,1,255,2,0,3,120,4,0,5,0</FixtureVal>
-   <FixtureVal ID="12">0,200,1,255,2,0,3,120,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,200,1,130,2,0,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="13">0,200,1,255,2,0,3,120,4,0,5,0</FixtureVal>
    <FixtureVal ID="5">0,200,1,130,2,0,3,255,4,0,5,0</FixtureVal>
-   <FixtureVal ID="14">0,200,1,130,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,200,1,255,2,0,3,120,4,0,5,0</FixtureVal>
    <FixtureVal ID="0">2,75,3,11,4,0,5,255,6,80,7,0,8,0</FixtureVal>
    <FixtureVal ID="1">2,75,3,11,4,0,5,255,6,80,7,0,8,0</FixtureVal>
    <FixtureVal ID="2">2,75,3,11,4,0,5,255,6,80,7,0,8,0</FixtureVal>
    <FixtureVal ID="3">2,75,3,11,4,0,5,255,6,80,7,0,8,0</FixtureVal>
   </Function>
   <Function ID="16" Type="Scene" Name="WHITE OUT">
-   <Speed FadeIn="423" FadeOut="423" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="4">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="10">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
@@ -543,7 +543,7 @@
     <StartOffset>270</StartOffset>
    </Fixture>
    <PropagationMode>Parallel</PropagationMode>
-   <Speed FadeIn="1500" FadeOut="1000" Duration="10666"/>
+   <Speed FadeIn="1500" FadeOut="1000" Duration="12666"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <Algorithm>Circle</Algorithm>
@@ -594,7 +594,7 @@
     <StartOffset>180</StartOffset>
    </Fixture>
    <PropagationMode>Parallel</PropagationMode>
-   <Speed FadeIn="1000" FadeOut="1000" Duration="10666"/>
+   <Speed FadeIn="1000" FadeOut="1000" Duration="12666"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <Algorithm>Eight</Algorithm>
@@ -645,7 +645,7 @@
     <StartOffset>270</StartOffset>
    </Fixture>
    <PropagationMode>Parallel</PropagationMode>
-   <Speed FadeIn="500" FadeOut="500" Duration="10666"/>
+   <Speed FadeIn="500" FadeOut="500" Duration="12666"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <Algorithm>Circle</Algorithm>
@@ -702,6 +702,18 @@
     <Frequency>3</Frequency>
     <Phase>0</Phase>
    </Axis>
+  </Function>
+  <Function ID="24" Type="Scene" Name="FRONT GLOW">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="6">0,50,1,7</FixtureVal>
+  </Function>
+  <Function ID="25" Type="Scene" Name="POS FRONT FL">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,129,1,43</FixtureVal>
+  </Function>
+  <Function ID="26" Type="Scene" Name="POS DRUMMER">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,127,1,19</FixtureVal>
   </Function>
   <Function ID="30" Type="Scene" Name="CHASE RED">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -782,7 +794,7 @@
    <FixtureVal ID="3">4,0,5,0</FixtureVal>
   </Function>
   <Function ID="37" Type="Chaser" Name="STROBE">
-   <Speed FadeIn="0" FadeOut="0" Duration="3000"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="881"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -847,7 +859,7 @@
     <StartOffset>180</StartOffset>
    </Fixture>
    <PropagationMode>Parallel</PropagationMode>
-   <Speed FadeIn="1500" FadeOut="1000" Duration="3000"/>
+   <Speed FadeIn="1500" FadeOut="1000" Duration="881"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <Algorithm>Line</Algorithm>
@@ -869,21 +881,21 @@
    </Axis>
   </Function>
   <Function ID="45" Type="Scene" Name="ROCK">
-   <Speed FadeIn="423" FadeOut="423" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="4">0,210,1,255,2,0,3,20,4,0,5,0</FixtureVal>
-   <FixtureVal ID="10">0,210,1,255,2,0,3,20,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,210,1,0,2,30,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,210,1,255,2,0,3,20,4,0,5,0</FixtureVal>
-   <FixtureVal ID="12">0,210,1,255,2,0,3,20,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,210,1,0,2,30,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="13">0,210,1,255,2,0,3,20,4,0,5,0</FixtureVal>
    <FixtureVal ID="5">0,210,1,0,2,30,3,255,4,0,5,0</FixtureVal>
-   <FixtureVal ID="14">0,210,1,0,2,30,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,210,1,255,2,0,3,20,4,0,5,0</FixtureVal>
    <FixtureVal ID="0">2,15,3,0,4,0,5,255,6,100,7,0,8,0</FixtureVal>
    <FixtureVal ID="1">2,15,3,0,4,0,5,255,6,100,7,0,8,0</FixtureVal>
    <FixtureVal ID="2">2,35,3,0,4,0,5,255,6,100,7,0,8,0</FixtureVal>
    <FixtureVal ID="3">2,35,3,0,4,0,5,255,6,100,7,0,8,0</FixtureVal>
   </Function>
   <Function ID="46" Type="Scene" Name="OCEAN">
-   <Speed FadeIn="423" FadeOut="423" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="4">0,170,1,0,2,180,3,200,4,0,5,0</FixtureVal>
    <FixtureVal ID="10">0,170,1,0,2,180,3,200,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,170,1,0,2,180,3,200,4,0,5,0</FixtureVal>
@@ -897,7 +909,7 @@
    <FixtureVal ID="3">2,25,3,0,4,0,5,230,6,160,7,0,8,0</FixtureVal>
   </Function>
   <Function ID="47" Type="Scene" Name="PURPLE HAZE">
-   <Speed FadeIn="423" FadeOut="423" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="4">0,180,1,130,2,0,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="10">0,180,1,130,2,0,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,180,1,130,2,0,3,255,4,0,5,0</FixtureVal>
@@ -911,21 +923,21 @@
    <FixtureVal ID="3">2,75,3,19,4,0,5,240,6,140,7,0,8,0</FixtureVal>
   </Function>
   <Function ID="48" Type="Scene" Name="SUNSET">
-   <Speed FadeIn="423" FadeOut="423" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="4">0,190,1,255,2,80,3,0,4,0,5,0</FixtureVal>
-   <FixtureVal ID="10">0,190,1,255,2,80,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,190,1,255,2,0,3,140,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,190,1,255,2,80,3,0,4,0,5,0</FixtureVal>
-   <FixtureVal ID="12">0,190,1,255,2,80,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,190,1,255,2,0,3,140,4,0,5,0</FixtureVal>
    <FixtureVal ID="13">0,190,1,255,2,80,3,0,4,0,5,0</FixtureVal>
    <FixtureVal ID="5">0,190,1,255,2,0,3,140,4,0,5,0</FixtureVal>
-   <FixtureVal ID="14">0,190,1,255,2,0,3,140,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,190,1,255,2,80,3,0,4,0,5,0</FixtureVal>
    <FixtureVal ID="0">2,55,3,0,4,0,5,240,6,140,7,0,8,0</FixtureVal>
    <FixtureVal ID="1">2,55,3,0,4,0,5,240,6,140,7,0,8,0</FixtureVal>
    <FixtureVal ID="2">2,75,3,0,4,0,5,240,6,140,7,0,8,0</FixtureVal>
    <FixtureVal ID="3">2,75,3,0,4,0,5,240,6,140,7,0,8,0</FixtureVal>
   </Function>
   <Function ID="49" Type="Scene" Name="BLINDER">
-   <Speed FadeIn="423" FadeOut="423" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="4">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="10">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
@@ -939,7 +951,7 @@
    <FixtureVal ID="3">4,0,5,0</FixtureVal>
   </Function>
   <Function ID="50" Type="Scene" Name="ENCORE">
-   <Speed FadeIn="423" FadeOut="423" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="4">0,200,1,255,2,200,3,140,4,0,5,0</FixtureVal>
    <FixtureVal ID="10">0,200,1,255,2,200,3,140,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,200,1,255,2,200,3,140,4,0,5,0</FixtureVal>
@@ -953,7 +965,7 @@
    <FixtureVal ID="3">2,0,3,0,4,0,5,255,6,120,7,0,8,0</FixtureVal>
   </Function>
   <Function ID="51" Type="Scene" Name="WALKOUT">
-   <Speed FadeIn="423" FadeOut="423" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="4">0,70,1,255,2,110,3,0,4,0,5,0</FixtureVal>
    <FixtureVal ID="10">0,70,1,255,2,110,3,0,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,70,1,255,2,110,3,0,4,0,5,0</FixtureVal>
@@ -967,7 +979,7 @@
    <FixtureVal ID="3">2,45,3,0,4,0,5,0,6,200,7,0,8,0</FixtureVal>
   </Function>
   <Function ID="60" Type="Scene" Name="STRAWBERRY JAM">
-   <Speed FadeIn="423" FadeOut="423" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="4">0,230,1,255,2,0,3,0,4,0,5,0</FixtureVal>
    <FixtureVal ID="10">0,230,1,255,2,0,3,0,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,230,1,255,2,0,3,0,4,0,5,0</FixtureVal>
@@ -981,7 +993,7 @@
    <FixtureVal ID="3">2,15,3,0,4,0,5,255,6,80,7,0,8,0</FixtureVal>
   </Function>
   <Function ID="61" Type="Scene" Name="RASPBERRY">
-   <Speed FadeIn="423" FadeOut="423" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="4">0,230,1,255,2,0,3,120,4,0,5,0</FixtureVal>
    <FixtureVal ID="10">0,230,1,255,2,0,3,120,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,230,1,255,2,0,3,120,4,0,5,0</FixtureVal>
@@ -995,7 +1007,7 @@
    <FixtureVal ID="3">2,75,3,0,4,0,5,255,6,80,7,0,8,0</FixtureVal>
   </Function>
   <Function ID="62" Type="Scene" Name="GRAPE JELLY">
-   <Speed FadeIn="423" FadeOut="423" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="4">0,180,1,130,2,0,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="10">0,180,1,130,2,0,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,180,1,130,2,0,3,255,4,0,5,0</FixtureVal>
@@ -1009,7 +1021,7 @@
    <FixtureVal ID="3">2,75,3,19,4,0,5,240,6,140,7,0,8,0</FixtureVal>
   </Function>
   <Function ID="63" Type="Scene" Name="PLUM">
-   <Speed FadeIn="423" FadeOut="423" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="4">0,120,1,90,2,0,3,170,4,0,5,0</FixtureVal>
    <FixtureVal ID="10">0,120,1,90,2,0,3,170,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,120,1,90,2,0,3,170,4,0,5,0</FixtureVal>
@@ -1023,21 +1035,21 @@
    <FixtureVal ID="3">2,75,3,0,4,0,5,120,6,140,7,0,8,0</FixtureVal>
   </Function>
   <Function ID="64" Type="Scene" Name="JAM MIX">
-   <Speed FadeIn="423" FadeOut="423" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="4">0,220,1,255,2,0,3,0,4,0,5,0</FixtureVal>
-   <FixtureVal ID="10">0,220,1,255,2,0,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,220,1,130,2,0,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,220,1,255,2,0,3,0,4,0,5,0</FixtureVal>
-   <FixtureVal ID="12">0,220,1,255,2,0,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,220,1,130,2,0,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="13">0,220,1,255,2,0,3,0,4,0,5,0</FixtureVal>
    <FixtureVal ID="5">0,220,1,130,2,0,3,255,4,0,5,0</FixtureVal>
-   <FixtureVal ID="14">0,220,1,130,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,220,1,255,2,0,3,0,4,0,5,0</FixtureVal>
    <FixtureVal ID="0">2,15,3,0,4,0,5,255,6,80,7,0,8,0</FixtureVal>
    <FixtureVal ID="1">2,75,3,0,4,0,5,255,6,80,7,0,8,0</FixtureVal>
    <FixtureVal ID="2">2,75,3,0,4,0,5,255,6,80,7,0,8,0</FixtureVal>
    <FixtureVal ID="3">2,15,3,0,4,0,5,255,6,80,7,0,8,0</FixtureVal>
   </Function>
   <Function ID="65" Type="Chaser" Name="JAM CHASE">
-   <Speed FadeIn="0" FadeOut="0" Duration="3000"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="881"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -1049,12 +1061,12 @@
   <Function ID="66" Type="Scene" Name="JAM SWAP A">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="4">0,220,1,255,2,0,3,0,4,0,5,0</FixtureVal>
-   <FixtureVal ID="10">0,220,1,255,2,0,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,220,1,130,2,0,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,220,1,255,2,0,3,0,4,0,5,0</FixtureVal>
-   <FixtureVal ID="12">0,220,1,255,2,0,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,220,1,130,2,0,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="13">0,220,1,255,2,0,3,0,4,0,5,0</FixtureVal>
    <FixtureVal ID="5">0,220,1,130,2,0,3,255,4,0,5,0</FixtureVal>
-   <FixtureVal ID="14">0,220,1,130,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,220,1,255,2,0,3,0,4,0,5,0</FixtureVal>
    <FixtureVal ID="0">2,15,3,0,4,0,5,255,6,80,7,0,8,0</FixtureVal>
    <FixtureVal ID="1">2,15,3,0,4,0,5,255,6,80,7,0,8,0</FixtureVal>
    <FixtureVal ID="2">2,75,3,0,4,0,5,255,6,80,7,0,8,0</FixtureVal>
@@ -1063,19 +1075,19 @@
   <Function ID="67" Type="Scene" Name="JAM SWAP B">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="4">0,220,1,130,2,0,3,255,4,0,5,0</FixtureVal>
-   <FixtureVal ID="10">0,220,1,130,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,220,1,255,2,0,3,0,4,0,5,0</FixtureVal>
    <FixtureVal ID="11">0,220,1,130,2,0,3,255,4,0,5,0</FixtureVal>
-   <FixtureVal ID="12">0,220,1,130,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,220,1,255,2,0,3,0,4,0,5,0</FixtureVal>
    <FixtureVal ID="13">0,220,1,130,2,0,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="5">0,220,1,255,2,0,3,0,4,0,5,0</FixtureVal>
-   <FixtureVal ID="14">0,220,1,255,2,0,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,220,1,130,2,0,3,255,4,0,5,0</FixtureVal>
    <FixtureVal ID="0">2,75,3,0,4,0,5,255,6,80,7,0,8,0</FixtureVal>
    <FixtureVal ID="1">2,75,3,0,4,0,5,255,6,80,7,0,8,0</FixtureVal>
    <FixtureVal ID="2">2,15,3,0,4,0,5,255,6,80,7,0,8,0</FixtureVal>
    <FixtureVal ID="3">2,15,3,0,4,0,5,255,6,80,7,0,8,0</FixtureVal>
   </Function>
   <Function ID="68" Type="Chaser" Name="JAM SWAP">
-   <Speed FadeIn="0" FadeOut="0" Duration="3000"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="881"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -1192,7 +1204,7 @@
    <FixtureVal ID="14">0,0</FixtureVal>
   </Function>
   <Function ID="81" Type="Scene" Name="PAR FADE FULL">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="4">0,255</FixtureVal>
    <FixtureVal ID="10">0,255</FixtureVal>
    <FixtureVal ID="11">0,255</FixtureVal>
@@ -1202,12 +1214,12 @@
    <FixtureVal ID="14">0,255</FixtureVal>
   </Function>
   <Function ID="82" Type="Scene" Name="BACK WASH FULL">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Speed FadeIn="100" FadeOut="100" Duration="0"/>
    <FixtureVal ID="7">0,255</FixtureVal>
   </Function>
   <Function ID="83" Type="RGBMatrix" Name="PAR RUN" BlendMode="Mask">
    <Tempo>Beats</Tempo>
-   <Speed FadeIn="250" FadeOut="250" Duration="3000"/>
+   <Speed FadeIn="250" FadeOut="250" Duration="881"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <Algorithm Type="Script">Alternate</Algorithm>
@@ -1219,7 +1231,7 @@
   </Function>
   <Function ID="84" Type="RGBMatrix" Name="PAR ONE BY ONE" BlendMode="Mask">
    <Tempo>Beats</Tempo>
-   <Speed FadeIn="250" FadeOut="250" Duration="3000"/>
+   <Speed FadeIn="250" FadeOut="250" Duration="881"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <Algorithm Type="Script">One By One</Algorithm>
@@ -1227,18 +1239,18 @@
    <ControlMode>Dimmer</ControlMode>
    <FixtureGroup>1</FixtureGroup>
   </Function>
-  <Function ID="85" Type="RGBMatrix" Name="PAR EVEN/ODD" BlendMode="Mask">
+  <Function ID="85" Type="RGBMatrix" Name="PAR EVEN/ODD">
    <Tempo>Beats</Tempo>
-   <Speed FadeIn="125" FadeOut="125" Duration="3000"/>
+   <Speed FadeIn="125" FadeOut="125" Duration="881"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <Algorithm Type="Script">Even/Odd</Algorithm>
    <Color Index="0">4294967295</Color>
-   <ControlMode>RGB</ControlMode>
+   <ControlMode>Dimmer</ControlMode>
    <FixtureGroup>1</FixtureGroup>
   </Function>
   <Function ID="86" Type="RGBMatrix" Name="PAR STROBE">
-   <Speed FadeIn="0" FadeOut="0" Duration="3000"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="881"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <Algorithm Type="Script">Strobe</Algorithm>
@@ -1281,547 +1293,6 @@
    <ShowEnableButton>True</ShowEnableButton>
    <Collapsed>False</Collapsed>
    <Disabled>False</Disabled>
-   <SoloFrame Caption="LOOKS" ID="1">
-    <WindowState Visible="True" X="14" Y="14" Width="1008" Height="237"/>
-    <AllowResize>True</AllowResize>
-    <ShowHeader>True</ShowHeader>
-    <ShowEnableButton>False</ShowEnableButton>
-    <Collapsed>False</Collapsed>
-    <Disabled>False</Disabled>
-    <Button Caption="PARTY" ID="7">
-     <WindowState Visible="True" X="622" Y="36" Width="115" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4294901760</BackgroundColor>
-     </Appearance>
-     <Function ID="15"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="189" LowerValue="10" UpperValue="10" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="MC / HOST" ID="4">
-     <WindowState Visible="True" X="255" Y="36" Width="115" Height="57"/>
-     <Appearance>
-      <ForegroundColor>4278190080</ForegroundColor>
-      <BackgroundColor>4294967295</BackgroundColor>
-     </Appearance>
-     <Function ID="12"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="186" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="JAM SWAP" ID="46">
-     <WindowState Visible="True" X="745" Y="165" Width="115" Height="57"/>
-     <Appearance>
-      <ForegroundColor>4278190080</ForegroundColor>
-      <BackgroundColor>4294921471</BackgroundColor>
-     </Appearance>
-     <Function ID="68"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="174" LowerValue="104" UpperValue="104" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="ROCK" ID="24">
-     <WindowState Visible="True" X="10" Y="100" Width="115" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4294921292</BackgroundColor>
-     </Appearance>
-     <Function ID="45"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="176" LowerValue="8" UpperValue="8" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="JAM CHASE" ID="45">
-     <WindowState Visible="True" X="622" Y="165" Width="115" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4287057151</BackgroundColor>
-     </Appearance>
-     <Function ID="65"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="173" LowerValue="96" UpperValue="96" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="GRAPE JELLY" ID="42">
-     <WindowState Visible="True" X="255" Y="165" Width="115" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4286185727</BackgroundColor>
-     </Appearance>
-     <Function ID="62"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="170" LowerValue="162" UpperValue="162" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="PURPLE HAZE" ID="26">
-     <WindowState Visible="True" X="255" Y="100" Width="115" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4286185727</BackgroundColor>
-     </Appearance>
-     <Function ID="47"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="178" LowerValue="162" UpperValue="162" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="ACOUSTIC" ID="5">
-     <WindowState Visible="True" X="378" Y="36" Width="115" Height="57"/>
-     <Appearance>
-      <ForegroundColor>4278190080</ForegroundColor>
-      <BackgroundColor>4294950252</BackgroundColor>
-     </Appearance>
-     <Function ID="13"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="187" LowerValue="16" UpperValue="16" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="PLUM" ID="43">
-     <WindowState Visible="True" X="378" Y="165" Width="115" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4279828580</BackgroundColor>
-     </Appearance>
-     <Function ID="63"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="171" LowerValue="100" UpperValue="100" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="WALKOUT" ID="30">
-     <WindowState Visible="True" X="745" Y="100" Width="115" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4280752896</BackgroundColor>
-     </Appearance>
-     <Function ID="51"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="182" LowerValue="22" UpperValue="22" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="HOUSE" ID="2">
-     <WindowState Visible="True" X="10" Y="36" Width="115" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4294923264</BackgroundColor>
-     </Appearance>
-     <Function ID="10"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="184" LowerValue="18" UpperValue="18" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="BLINDER" ID="28">
-     <WindowState Visible="True" X="500" Y="100" Width="115" Height="57"/>
-     <Appearance>
-      <ForegroundColor>4278190080</ForegroundColor>
-      <BackgroundColor>4294967295</BackgroundColor>
-     </Appearance>
-     <Function ID="49"/>
-     <Action Override="0" ForceLTP="0">Flash</Action>
-     <Input ID="0" Universe="2" Channel="180" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="CHANGEOVER" ID="3">
-     <WindowState Visible="True" X="133" Y="36" Width="115" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4278212095</BackgroundColor>
-     </Appearance>
-     <Function ID="11"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="185" LowerValue="82" UpperValue="82" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="RASPBERRY" ID="41">
-     <WindowState Visible="True" X="133" Y="165" Width="115" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4294902015</BackgroundColor>
-     </Appearance>
-     <Function ID="61"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="169" LowerValue="106" UpperValue="106" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="SUNSET" ID="27">
-     <WindowState Visible="True" X="378" Y="100" Width="115" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4294920704</BackgroundColor>
-     </Appearance>
-     <Function ID="48"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="179" LowerValue="168" UpperValue="168" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="JAM MIX" ID="44">
-     <WindowState Visible="True" X="500" Y="165" Width="115" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4294901844</BackgroundColor>
-     </Appearance>
-     <Function ID="64"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="172" LowerValue="114" UpperValue="114" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="STRAWBERRY" ID="40">
-     <WindowState Visible="True" X="10" Y="165" Width="115" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4294901760</BackgroundColor>
-     </Appearance>
-     <Function ID="60"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="168" LowerValue="10" UpperValue="10" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="OCEAN" ID="25">
-     <WindowState Visible="True" X="133" Y="100" Width="115" Height="57"/>
-     <Appearance>
-      <ForegroundColor>4278190080</ForegroundColor>
-      <BackgroundColor>4278255513</BackgroundColor>
-     </Appearance>
-     <Function ID="46"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="177" LowerValue="66" UpperValue="66" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="COLOUR CHILL" ID="6">
-     <WindowState Visible="True" X="500" Y="36" Width="115" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4294902015</BackgroundColor>
-     </Appearance>
-     <Function ID="14"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="188" LowerValue="106" UpperValue="106" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="ENCORE" ID="29">
-     <WindowState Visible="True" X="622" Y="100" Width="115" Height="57"/>
-     <Appearance>
-      <ForegroundColor>4278190080</ForegroundColor>
-      <BackgroundColor>4294934272</BackgroundColor>
-     </Appearance>
-     <Function ID="50"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="181" LowerValue="192" UpperValue="192" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="WHITE OUT" ID="8">
-     <WindowState Visible="True" X="745" Y="36" Width="115" Height="57"/>
-     <Appearance>
-      <ForegroundColor>4278190080</ForegroundColor>
-      <BackgroundColor>4294967295</BackgroundColor>
-     </Appearance>
-     <Function ID="16"/>
-     <Action Override="0" ForceLTP="0">Flash</Action>
-     <Input ID="0" Universe="2" Channel="190" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="STOP ALL" ID="17">
-     <WindowState Visible="True" X="867" Y="36" Width="115" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4294914867</BackgroundColor>
-     </Appearance>
-     <Function ID="4294967295"/>
-     <Action>StopAll</Action>
-     <Input ID="0" Universe="2" Channel="191" LowerValue="8" UpperValue="8" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-   </SoloFrame>
-   <SoloFrame Caption="PAR CHASES" ID="108">
-    <WindowState Visible="True" X="14" Y="460" Width="619" Height="180"/>
-    <AllowResize>True</AllowResize>
-    <ShowHeader>True</ShowHeader>
-    <ShowEnableButton>False</ShowEnableButton>
-    <Collapsed>False</Collapsed>
-    <Disabled>False</Disabled>
-    <Button Caption="PAR FADE" ID="101">
-     <WindowState Visible="True" X="212" Y="36" Width="194" Height="57"/>
-     <Appearance>
-      <ForegroundColor>4278190080</ForegroundColor>
-      <BackgroundColor>4294967040</BackgroundColor>
-     </Appearance>
-     <Function ID="79"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="138" LowerValue="26" UpperValue="26" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="RUN" ID="104">
-     <WindowState Visible="True" X="414" Y="36" Width="194" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4294901900</BackgroundColor>
-     </Appearance>
-     <Function ID="83"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="140" LowerValue="190" UpperValue="190" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="ONE BY ONE" ID="105">
-     <WindowState Visible="True" X="10" Y="100" Width="194" Height="57"/>
-     <Appearance>
-      <ForegroundColor>4278190080</ForegroundColor>
-      <BackgroundColor>4278236415</BackgroundColor>
-     </Appearance>
-     <Function ID="84"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="141" LowerValue="74" UpperValue="74" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="PAR STROBE" ID="107">
-     <WindowState Visible="True" X="414" Y="100" Width="194" Height="57"/>
-     <Appearance>
-      <ForegroundColor>4278190080</ForegroundColor>
-      <BackgroundColor>4294967295</BackgroundColor>
-     </Appearance>
-     <Function ID="86"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="143" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="EVEN/ODD" ID="106">
-     <WindowState Visible="True" X="212" Y="100" Width="194" Height="57"/>
-     <Appearance>
-      <ForegroundColor>4278190080</ForegroundColor>
-      <BackgroundColor>4278241400</BackgroundColor>
-     </Appearance>
-     <Function ID="85"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="142" LowerValue="154" UpperValue="154" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="COLOUR CHASE" ID="15">
-     <WindowState Visible="True" X="10" Y="36" Width="194" Height="57"/>
-     <Appearance>
-      <ForegroundColor>4278190080</ForegroundColor>
-      <BackgroundColor>4294921471</BackgroundColor>
-     </Appearance>
-     <Function ID="34"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="136" LowerValue="104" UpperValue="104" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-   </SoloFrame>
-   <Frame Caption="FLASH / STROBE" ID="14">
-    <WindowState Visible="True" X="648" Y="460" Width="374" Height="180"/>
-    <AllowResize>True</AllowResize>
-    <ShowHeader>True</ShowHeader>
-    <ShowEnableButton>False</ShowEnableButton>
-    <Collapsed>False</Collapsed>
-    <Disabled>False</Disabled>
-    <Button Caption="BACK WASH FLASH" ID="103">
-     <WindowState Visible="True" X="129" Y="36" Width="111" Height="129"/>
-     <Appearance>
-      <ForegroundColor>4278190080</ForegroundColor>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="82"/>
-     <Action Override="0" ForceLTP="0">Flash</Action>
-     <Input ID="0" Universe="2" Channel="164" LowerValue="234" UpperValue="234" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="PARS FLASH" ID="102">
-     <WindowState Visible="True" X="10" Y="36" Width="111" Height="129"/>
-     <Appearance>
-      <ForegroundColor>4278190080</ForegroundColor>
-      <BackgroundColor>4294921471</BackgroundColor>
-     </Appearance>
-     <Function ID="81"/>
-     <Action Override="0" ForceLTP="0">Flash</Action>
-     <Input ID="0" Universe="2" Channel="137" LowerValue="104" UpperValue="104" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="STROBE" ID="16">
-     <WindowState Visible="True" X="248" Y="36" Width="111" Height="129"/>
-     <Appearance>
-      <BackgroundColor>4294907136</BackgroundColor>
-     </Appearance>
-     <Function ID="37"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="139" LowerValue="120" UpperValue="120" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-   </Frame>
-   <XYPad Caption="FRONT LEFT POSITION" ID="69" InvertedAppearance="0">
-    <WindowState Visible="True" X="1267" Y="514" Width="446" Height="288"/>
-    <Appearance>
-     <Font>Roboto Condensed,31,-1,5,700,0,0,0,0,0,0,0,0,0,0,1</Font>
-    </Appearance>
-    <Fixture ID="0" Head="0"/>
-    <Window hMin="0" hMax="255" vMin="0" vMax="255"/>
-    <Pan Position="113.669">
-     <Input ID="0" Universe="3" Channel="20"/>
-    </Pan>
-    <Tilt Position="194.219">
-     <Input ID="2" Universe="3" Channel="19"/>
-    </Tilt>
-    <FloorPosition X="2.5" Y="0" Z="3"/>
-   </XYPad>
-   <SpeedDial Caption="MOVE DURATION" ID="100">
-    <WindowState Visible="True" X="432" Y="655" Width="194" Height="147"/>
-    <Visibility>99</Visibility>
-    <Time>10666</Time>
-    <AbsoluteValue Minimum="0" Maximum="20000">
-     <Input ID="0" Universe="3" Channel="16"/>
-    </AbsoluteValue>
-    <Function FadeIn="0" FadeOut="0" Duration="6">1</Function>
-    <Function FadeIn="0" FadeOut="0" Duration="6">20</Function>
-    <Function FadeIn="0" FadeOut="0" Duration="6">21</Function>
-    <Function FadeIn="0" FadeOut="0" Duration="6">22</Function>
-   </SpeedDial>
-   <SpeedDial Caption="FADE" ID="47">
-    <WindowState Visible="True" X="223" Y="655" Width="194" Height="147"/>
-    <Visibility>99</Visibility>
-    <Time>423</Time>
-    <AbsoluteValue Minimum="0" Maximum="3000">
-     <Input ID="0" Universe="3" Channel="17"/>
-    </AbsoluteValue>
-    <Function FadeIn="6" FadeOut="6" Duration="0">10</Function>
-    <Function FadeIn="6" FadeOut="6" Duration="0">11</Function>
-    <Function FadeIn="6" FadeOut="6" Duration="0">12</Function>
-    <Function FadeIn="6" FadeOut="6" Duration="0">13</Function>
-    <Function FadeIn="6" FadeOut="6" Duration="0">14</Function>
-    <Function FadeIn="6" FadeOut="6" Duration="0">15</Function>
-    <Function FadeIn="6" FadeOut="6" Duration="0">16</Function>
-    <Function FadeIn="6" FadeOut="6" Duration="0">45</Function>
-    <Function FadeIn="6" FadeOut="6" Duration="0">46</Function>
-    <Function FadeIn="6" FadeOut="6" Duration="0">47</Function>
-    <Function FadeIn="6" FadeOut="6" Duration="0">48</Function>
-    <Function FadeIn="6" FadeOut="6" Duration="0">49</Function>
-    <Function FadeIn="6" FadeOut="6" Duration="0">50</Function>
-    <Function FadeIn="6" FadeOut="6" Duration="0">51</Function>
-    <Function FadeIn="6" FadeOut="6" Duration="0">60</Function>
-    <Function FadeIn="6" FadeOut="6" Duration="0">61</Function>
-    <Function FadeIn="6" FadeOut="6" Duration="0">62</Function>
-    <Function FadeIn="6" FadeOut="6" Duration="0">63</Function>
-    <Function FadeIn="6" FadeOut="6" Duration="0">64</Function>
-    <Function FadeIn="6" FadeOut="6" Duration="0">81</Function>
-    <Function FadeIn="6" FadeOut="6" Duration="0">82</Function>
-   </SpeedDial>
-   <SpeedDial Caption="CHASE SPEED" ID="18">
-    <WindowState Visible="True" X="14" Y="655" Width="194" Height="147"/>
-    <Visibility>644</Visibility>
-    <Time>0</Time>
-    <AbsoluteValue Minimum="0" Maximum="3000">
-     <Input ID="0" Universe="2" Channel="135" LowerValue="1" UpperValue="26" LowerParams="6" UpperParams="6" MonitorParams="6"/>
-    </AbsoluteValue>
-    <Function FadeIn="0" FadeOut="0" Duration="6">37</Function>
-    <Function FadeIn="0" FadeOut="0" Duration="6">44</Function>
-    <Function FadeIn="0" FadeOut="0" Duration="6">65</Function>
-    <Function FadeIn="0" FadeOut="0" Duration="6">68</Function>
-    <Function FadeIn="0" FadeOut="0" Duration="6">83</Function>
-    <Function FadeIn="0" FadeOut="0" Duration="6">84</Function>
-    <Function FadeIn="0" FadeOut="0" Duration="6">85</Function>
-    <Function FadeIn="0" FadeOut="0" Duration="6">86</Function>
-   </SpeedDial>
-   <Frame Caption="LEVELS" ID="37">
-    <WindowState Visible="True" X="1267" Y="14" Width="446" Height="486"/>
-    <AllowResize>True</AllowResize>
-    <ShowHeader>True</ShowHeader>
-    <ShowEnableButton>False</ShowEnableButton>
-    <Collapsed>False</Collapsed>
-    <Disabled>False</Disabled>
-    <Slider Caption="MOVERS" ID="33" WidgetStyle="Slider" InvertedAppearance="false" CatchValues="true">
-     <WindowState Visible="True" X="82" Y="36" Width="64" Height="439"/>
-     <Input ID="0" Universe="2" Channel="49"/>
-     <SliderMode ValueDisplayStyle="Percentage" Monitor="true">Level</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="0">
-      <Channel Fixture="0">5</Channel>
-      <Channel Fixture="1">5</Channel>
-      <Channel Fixture="2">5</Channel>
-      <Channel Fixture="3">5</Channel>
-     </Level>
-    </Slider>
-    <Slider Caption="MASTER" ID="36" WidgetStyle="Slider" InvertedAppearance="false" CatchValues="true">
-     <WindowState Visible="True" X="287" Y="33" Width="64" Height="439"/>
-     <Input ID="0" Universe="2" Channel="56"/>
-     <SliderMode ValueDisplayStyle="Percentage">GrandMaster</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="255"/>
-    </Slider>
-    <Slider Caption="PARS" ID="32" WidgetStyle="Slider" InvertedAppearance="false" CatchValues="true">
-     <WindowState Visible="True" X="10" Y="36" Width="64" Height="439"/>
-     <Input ID="0" Universe="2" Channel="48"/>
-     <SliderMode ValueDisplayStyle="Percentage" Monitor="true">Level</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="0">
-      <Channel Fixture="4">0</Channel>
-      <Channel Fixture="5">0</Channel>
-      <Channel Fixture="10">0</Channel>
-      <Channel Fixture="11">0</Channel>
-      <Channel Fixture="12">0</Channel>
-      <Channel Fixture="13">0</Channel>
-      <Channel Fixture="14">0</Channel>
-     </Level>
-    </Slider>
-    <Slider Caption="STROBE" ID="66" WidgetStyle="Slider" InvertedAppearance="false" CatchValues="true">
-     <WindowState Visible="True" X="219" Y="33" Width="64" Height="439"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Input ID="0" Universe="2" Channel="55"/>
-     <SliderMode ValueDisplayStyle="Exact" Monitor="true">Level</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="0">
-      <Channel Fixture="0">4</Channel>
-      <Channel Fixture="1">4</Channel>
-      <Channel Fixture="2">4</Channel>
-      <Channel Fixture="3">4</Channel>
-      <Channel Fixture="4">4</Channel>
-      <Channel Fixture="5">4</Channel>
-      <Channel Fixture="10">4</Channel>
-      <Channel Fixture="11">4</Channel>
-      <Channel Fixture="12">4</Channel>
-      <Channel Fixture="13">4</Channel>
-      <Channel Fixture="14">4</Channel>
-     </Level>
-    </Slider>
-    <Slider Caption="RGB DIMMER" ID="68" WidgetStyle="Slider" InvertedAppearance="false" CatchValues="true">
-     <WindowState Visible="True" X="152" Y="33" Width="64" Height="439"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Input ID="0" Universe="2" Channel="54"/>
-     <SliderMode ValueDisplayStyle="Exact" Monitor="true">Level</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="0">
-      <Channel Fixture="6">0</Channel>
-     </Level>
-    </Slider>
-   </Frame>
-   <SoloFrame Caption="GOBOS" ID="55">
-    <WindowState Visible="True" X="1036" Y="14" Width="216" Height="316"/>
-    <AllowResize>True</AllowResize>
-    <ShowHeader>True</ShowHeader>
-    <ShowEnableButton>False</ShowEnableButton>
-    <Collapsed>False</Collapsed>
-    <Disabled>False</Disabled>
-    <Button Caption="GOBO 3" ID="51">
-     <WindowState Visible="True" X="111" Y="100" Width="93" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4286185727</BackgroundColor>
-     </Appearance>
-     <Function ID="75"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="147" LowerValue="162" UpperValue="162" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="OPEN" ID="48">
-     <WindowState Visible="True" X="10" Y="36" Width="93" Height="57"/>
-     <Appearance>
-      <ForegroundColor>4278190080</ForegroundColor>
-      <BackgroundColor>4294967295</BackgroundColor>
-     </Appearance>
-     <Function ID="72"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="144" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="GOBO 4" ID="52">
-     <WindowState Visible="True" X="10" Y="165" Width="93" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4278255513</BackgroundColor>
-     </Appearance>
-     <Function ID="76"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="148" LowerValue="66" UpperValue="66" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="GOBO 5" ID="53">
-     <WindowState Visible="True" X="111" Y="165" Width="93" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4294901760</BackgroundColor>
-     </Appearance>
-     <Function ID="77"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="149" LowerValue="10" UpperValue="10" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="GOBO 6" ID="54">
-     <WindowState Visible="True" X="10" Y="230" Width="93" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4284045568</BackgroundColor>
-     </Appearance>
-     <Function ID="78"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="150" LowerValue="28" UpperValue="28" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="GOBO 1" ID="49">
-     <WindowState Visible="True" X="111" Y="36" Width="93" Height="57"/>
-     <Appearance>
-      <ForegroundColor>4278190080</ForegroundColor>
-      <BackgroundColor>4294967040</BackgroundColor>
-     </Appearance>
-     <Function ID="73"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="145" LowerValue="26" UpperValue="26" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="GOBO 2" ID="50">
-     <WindowState Visible="True" X="10" Y="100" Width="93" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4294921471</BackgroundColor>
-     </Appearance>
-     <Function ID="74"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="146" LowerValue="104" UpperValue="104" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-   </SoloFrame>
-   <SpeedDial Caption="BPM TAP" ID="70">
-    <WindowState Visible="True" X="677" Y="658" Width="263" Height="150" Z="4"/>
-    <Visibility>4</Visibility>
-    <Time>561</Time>
-    <ControlBPM>True</ControlBPM>
-    <AbsoluteValue Minimum="0" Maximum="10000"/>
-    <Input ID="1" Universe="2" Channel="135" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="6" UpperParams="6" MonitorParams="6"/>
-   </SpeedDial>
    <SoloFrame Caption="MOVEMENT" ID="10">
     <WindowState Visible="True" X="14" Y="266" Width="619" Height="180"/>
     <AllowResize>True</AllowResize>
@@ -1829,44 +1300,6 @@
     <ShowEnableButton>False</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
-    <Button Caption="Ceiling circle" ID="34">
-     <WindowState Visible="True" X="212" Y="100" Width="194" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="1"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="156" LowerValue="234" UpperValue="234" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="Circle Relative" ID="35">
-     <WindowState Visible="True" X="414" Y="100" Width="194" Height="57"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="19"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="157" LowerValue="234" UpperValue="234" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="SWEEP" ID="12">
-     <WindowState Visible="True" X="212" Y="36" Width="194" Height="57"/>
-     <Appearance>
-      <ForegroundColor>4278190080</ForegroundColor>
-      <BackgroundColor>4278255445</BackgroundColor>
-     </Appearance>
-     <Function ID="21"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="153" LowerValue="58" UpperValue="58" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
-    <Button Caption="PARTY CIRCLE" ID="13">
-     <WindowState Visible="True" X="414" Y="36" Width="194" Height="57"/>
-     <Appearance>
-      <ForegroundColor>4278190080</ForegroundColor>
-      <BackgroundColor>4283760384</BackgroundColor>
-     </Appearance>
-     <Function ID="22"/>
-     <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="154" LowerValue="34" UpperValue="34" LowerParams="6" UpperParams="9" MonitorParams="6"/>
-    </Button>
     <Button Caption="SLOW CIRCLE" ID="11">
      <WindowState Visible="True" X="10" Y="36" Width="194" Height="57"/>
      <Appearance>
@@ -1887,6 +1320,350 @@
      <Action>Toggle</Action>
      <Input ID="0" Universe="2" Channel="155" LowerValue="50" UpperValue="50" LowerParams="6" UpperParams="9" MonitorParams="6"/>
     </Button>
+    <Button Caption="SWEEP" ID="12">
+     <WindowState Visible="True" X="212" Y="36" Width="194" Height="57"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4278255445</BackgroundColor>
+     </Appearance>
+     <Function ID="21"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="153" LowerValue="58" UpperValue="58" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="Circle Relative" ID="35">
+     <WindowState Visible="True" X="414" Y="100" Width="194" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="19"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="157" LowerValue="234" UpperValue="234" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="Ceiling circle" ID="34">
+     <WindowState Visible="True" X="212" Y="100" Width="194" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="1"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="156" LowerValue="234" UpperValue="234" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="PARTY CIRCLE" ID="13">
+     <WindowState Visible="True" X="414" Y="36" Width="194" Height="57"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4283760384</BackgroundColor>
+     </Appearance>
+     <Function ID="22"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="154" LowerValue="34" UpperValue="34" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+   </SoloFrame>
+   <SoloFrame Caption="LOOKS" ID="1">
+    <WindowState Visible="True" X="14" Y="14" Width="1008" Height="237"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>True</ShowHeader>
+    <ShowEnableButton>False</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="STRAWBERRY" ID="40">
+     <WindowState Visible="True" X="10" Y="165" Width="115" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4294901760</BackgroundColor>
+     </Appearance>
+     <Function ID="60"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="168" LowerValue="10" UpperValue="10" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="SUNSET" ID="27">
+     <WindowState Visible="True" X="378" Y="100" Width="115" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4294920704</BackgroundColor>
+     </Appearance>
+     <Function ID="48"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="179" LowerValue="168" UpperValue="168" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="BLINDER" ID="28">
+     <WindowState Visible="True" X="500" Y="100" Width="115" Height="57"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294967295</BackgroundColor>
+     </Appearance>
+     <Function ID="49"/>
+     <Action Override="0" ForceLTP="0">Flash</Action>
+     <Input ID="0" Universe="2" Channel="180" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="COLOUR CHILL" ID="6">
+     <WindowState Visible="True" X="500" Y="36" Width="115" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4294902015</BackgroundColor>
+     </Appearance>
+     <Function ID="14"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="188" LowerValue="106" UpperValue="106" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="PLUM" ID="43">
+     <WindowState Visible="True" X="378" Y="165" Width="115" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4279828580</BackgroundColor>
+     </Appearance>
+     <Function ID="63"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="171" LowerValue="100" UpperValue="100" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="GRAPE JELLY" ID="42">
+     <WindowState Visible="True" X="255" Y="165" Width="115" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4286185727</BackgroundColor>
+     </Appearance>
+     <Function ID="62"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="170" LowerValue="162" UpperValue="162" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="HOUSE" ID="2">
+     <WindowState Visible="True" X="10" Y="36" Width="115" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4294923264</BackgroundColor>
+     </Appearance>
+     <Function ID="10"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="184" LowerValue="18" UpperValue="18" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="STOP ALL" ID="17">
+     <WindowState Visible="True" X="867" Y="36" Width="115" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4294914867</BackgroundColor>
+     </Appearance>
+     <Function ID="4294967295"/>
+     <Action>StopAll</Action>
+     <Input ID="0" Universe="2" Channel="191" LowerValue="8" UpperValue="8" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="ENCORE" ID="29">
+     <WindowState Visible="True" X="622" Y="100" Width="115" Height="57"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294934272</BackgroundColor>
+     </Appearance>
+     <Function ID="50"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="181" LowerValue="192" UpperValue="192" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="JAM MIX" ID="44">
+     <WindowState Visible="True" X="500" Y="165" Width="115" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4294901844</BackgroundColor>
+     </Appearance>
+     <Function ID="64"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="172" LowerValue="114" UpperValue="114" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="RASPBERRY" ID="41">
+     <WindowState Visible="True" X="133" Y="165" Width="115" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4294902015</BackgroundColor>
+     </Appearance>
+     <Function ID="61"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="169" LowerValue="106" UpperValue="106" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="CHANGEOVER" ID="3">
+     <WindowState Visible="True" X="133" Y="36" Width="115" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4278212095</BackgroundColor>
+     </Appearance>
+     <Function ID="11"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="185" LowerValue="82" UpperValue="82" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="WALKOUT" ID="30">
+     <WindowState Visible="True" X="745" Y="100" Width="115" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4280752896</BackgroundColor>
+     </Appearance>
+     <Function ID="51"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="182" LowerValue="22" UpperValue="22" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="OCEAN" ID="25">
+     <WindowState Visible="True" X="133" Y="100" Width="115" Height="57"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4278255513</BackgroundColor>
+     </Appearance>
+     <Function ID="46"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="177" LowerValue="66" UpperValue="66" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="PARTY" ID="7">
+     <WindowState Visible="True" X="622" Y="36" Width="115" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4294901760</BackgroundColor>
+     </Appearance>
+     <Function ID="15"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="189" LowerValue="10" UpperValue="10" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="JAM SWAP" ID="46">
+     <WindowState Visible="True" X="745" Y="165" Width="115" Height="57"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294921471</BackgroundColor>
+     </Appearance>
+     <Function ID="68"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="174" LowerValue="104" UpperValue="104" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="ACOUSTIC" ID="5">
+     <WindowState Visible="True" X="378" Y="36" Width="115" Height="57"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294950252</BackgroundColor>
+     </Appearance>
+     <Function ID="13"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="187" LowerValue="16" UpperValue="16" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="MC / HOST" ID="4">
+     <WindowState Visible="True" X="255" Y="36" Width="115" Height="57"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294967295</BackgroundColor>
+     </Appearance>
+     <Function ID="12"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="186" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="JAM CHASE" ID="45">
+     <WindowState Visible="True" X="622" Y="165" Width="115" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4287057151</BackgroundColor>
+     </Appearance>
+     <Function ID="65"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="173" LowerValue="96" UpperValue="96" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="PURPLE HAZE" ID="26">
+     <WindowState Visible="True" X="255" Y="100" Width="115" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4286185727</BackgroundColor>
+     </Appearance>
+     <Function ID="47"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="178" LowerValue="162" UpperValue="162" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="ROCK" ID="24">
+     <WindowState Visible="True" X="10" Y="100" Width="115" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4294921292</BackgroundColor>
+     </Appearance>
+     <Function ID="45"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="176" LowerValue="8" UpperValue="8" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="WHITE OUT" ID="8">
+     <WindowState Visible="True" X="745" Y="36" Width="115" Height="57"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294967295</BackgroundColor>
+     </Appearance>
+     <Function ID="16"/>
+     <Action Override="0" ForceLTP="0">Flash</Action>
+     <Input ID="0" Universe="2" Channel="190" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+   </SoloFrame>
+   <SpeedDial Caption="MOVE DURATION" ID="100">
+    <WindowState Visible="True" X="432" Y="655" Width="194" Height="147"/>
+    <Visibility>99</Visibility>
+    <Time>12666</Time>
+    <AbsoluteValue Minimum="0" Maximum="20000">
+     <Input ID="0" Universe="3" Channel="16"/>
+    </AbsoluteValue>
+    <Function FadeIn="0" FadeOut="0" Duration="6">1</Function>
+    <Function FadeIn="0" FadeOut="0" Duration="6">20</Function>
+    <Function FadeIn="0" FadeOut="0" Duration="6">21</Function>
+    <Function FadeIn="0" FadeOut="0" Duration="6">22</Function>
+   </SpeedDial>
+   <SpeedDial Caption="BPM TAP" ID="70">
+    <WindowState Visible="True" X="677" Y="658" Width="263" Height="150" Z="4"/>
+    <Visibility>4</Visibility>
+    <Time>1116</Time>
+    <ControlBPM>True</ControlBPM>
+    <AbsoluteValue Minimum="0" Maximum="10000"/>
+    <Input ID="1" Universe="2" Channel="135" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+   </SpeedDial>
+   <SoloFrame Caption="GOBOS" ID="55">
+    <WindowState Visible="True" X="1036" Y="14" Width="216" Height="316"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>True</ShowHeader>
+    <ShowEnableButton>False</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="GOBO 4" ID="52">
+     <WindowState Visible="True" X="10" Y="165" Width="93" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4278255513</BackgroundColor>
+     </Appearance>
+     <Function ID="76"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="148" LowerValue="66" UpperValue="66" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="GOBO 1" ID="49">
+     <WindowState Visible="True" X="111" Y="36" Width="93" Height="57"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294967040</BackgroundColor>
+     </Appearance>
+     <Function ID="73"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="145" LowerValue="26" UpperValue="26" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="OPEN" ID="48">
+     <WindowState Visible="True" X="10" Y="36" Width="93" Height="57"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294967295</BackgroundColor>
+     </Appearance>
+     <Function ID="72"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="144" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="GOBO 5" ID="53">
+     <WindowState Visible="True" X="111" Y="165" Width="93" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4294901760</BackgroundColor>
+     </Appearance>
+     <Function ID="77"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="149" LowerValue="10" UpperValue="10" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="GOBO 2" ID="50">
+     <WindowState Visible="True" X="10" Y="100" Width="93" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4294921471</BackgroundColor>
+     </Appearance>
+     <Function ID="74"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="146" LowerValue="104" UpperValue="104" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="GOBO 3" ID="51">
+     <WindowState Visible="True" X="111" Y="100" Width="93" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4286185727</BackgroundColor>
+     </Appearance>
+     <Function ID="75"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="147" LowerValue="162" UpperValue="162" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="GOBO 6" ID="54">
+     <WindowState Visible="True" X="10" Y="230" Width="93" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4284045568</BackgroundColor>
+     </Appearance>
+     <Function ID="78"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="150" LowerValue="28" UpperValue="28" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
    </SoloFrame>
    <SoloFrame Caption="POSITION" ID="19">
     <WindowState Visible="True" X="648" Y="266" Width="374" Height="180"/>
@@ -1895,6 +1672,16 @@
     <ShowEnableButton>False</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
+    <Button Caption="WIDE BAND" ID="21">
+     <WindowState Visible="True" X="190" Y="36" Width="172" Height="57"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294967040</BackgroundColor>
+     </Appearance>
+     <Function ID="41"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="161" LowerValue="26" UpperValue="26" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
     <Button Caption="FRONT SPOT" ID="20">
      <WindowState Visible="True" X="10" Y="36" Width="172" Height="57"/>
      <Appearance>
@@ -1923,17 +1710,266 @@
      <Action>Toggle</Action>
      <Input ID="0" Universe="2" Channel="162" LowerValue="28" UpperValue="28" LowerParams="6" UpperParams="9" MonitorParams="6"/>
     </Button>
-    <Button Caption="WIDE BAND" ID="21">
-     <WindowState Visible="True" X="190" Y="36" Width="172" Height="57"/>
+   </SoloFrame>
+   <SoloFrame Caption="PAR CHASES" ID="108">
+    <WindowState Visible="True" X="14" Y="460" Width="619" Height="180"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>True</ShowHeader>
+    <ShowEnableButton>False</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="EVEN/ODD" ID="106">
+     <WindowState Visible="True" X="212" Y="100" Width="194" Height="57"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4278241400</BackgroundColor>
+     </Appearance>
+     <Function ID="85"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="142" LowerValue="154" UpperValue="154" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="PAR FADE" ID="101">
+     <WindowState Visible="True" X="212" Y="36" Width="194" Height="57"/>
      <Appearance>
       <ForegroundColor>4278190080</ForegroundColor>
       <BackgroundColor>4294967040</BackgroundColor>
      </Appearance>
-     <Function ID="41"/>
+     <Function ID="79"/>
      <Action>Toggle</Action>
-     <Input ID="0" Universe="2" Channel="161" LowerValue="26" UpperValue="26" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+     <Input ID="0" Universe="2" Channel="138" LowerValue="26" UpperValue="26" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="PAR STROBE" ID="107">
+     <WindowState Visible="True" X="414" Y="100" Width="194" Height="57"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294967295</BackgroundColor>
+     </Appearance>
+     <Function ID="86"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="143" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="RUN" ID="104">
+     <WindowState Visible="True" X="414" Y="36" Width="194" Height="57"/>
+     <Appearance>
+      <BackgroundColor>4294901900</BackgroundColor>
+     </Appearance>
+     <Function ID="83"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="140" LowerValue="190" UpperValue="190" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="ONE BY ONE" ID="105">
+     <WindowState Visible="True" X="10" Y="100" Width="194" Height="57"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4278236415</BackgroundColor>
+     </Appearance>
+     <Function ID="84"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="141" LowerValue="74" UpperValue="74" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="COLOUR CHASE" ID="15">
+     <WindowState Visible="True" X="10" Y="36" Width="194" Height="57"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294921471</BackgroundColor>
+     </Appearance>
+     <Function ID="34"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="136" LowerValue="104" UpperValue="104" LowerParams="6" UpperParams="9" MonitorParams="6"/>
     </Button>
    </SoloFrame>
+   <Button Caption="POS DRUMMER" ID="38">
+    <WindowState Visible="True" X="959" Y="658" Width="112" Height="75"/>
+    <Appearance>
+     <BackgroundColor>4282664004</BackgroundColor>
+    </Appearance>
+    <Function ID="26"/>
+    <Action>Toggle</Action>
+   </Button>
+   <Button Caption="POS FRONT FL" ID="9">
+    <WindowState Visible="True" X="1091" Y="658" Width="112" Height="75"/>
+    <Appearance>
+     <BackgroundColor>4282664004</BackgroundColor>
+    </Appearance>
+    <Function ID="25"/>
+    <Action>Toggle</Action>
+   </Button>
+   <XYPad Caption="FRONT LEFT POSITION" ID="69" InvertedAppearance="0">
+    <WindowState Visible="True" X="1267" Y="514" Width="446" Height="288"/>
+    <Appearance>
+     <Font>Roboto Condensed,31,-1,5,700,0,0,0,0,0,0,0,0,0,0,1</Font>
+    </Appearance>
+    <Fixture ID="0" Head="0"/>
+    <Window hMin="0" hMax="255" vMin="0" vMax="255"/>
+    <Pan Position="113.669">
+     <Input ID="0" Universe="3" Channel="20"/>
+    </Pan>
+    <Tilt Position="194.219">
+     <Input ID="2" Universe="3" Channel="19"/>
+    </Tilt>
+    <FloorPosition X="2.5" Y="0" Z="3"/>
+   </XYPad>
+   <SpeedDial Caption="CHASE SPEED" ID="18">
+    <WindowState Visible="True" X="14" Y="655" Width="194" Height="147"/>
+    <Visibility>644</Visibility>
+    <Time>881</Time>
+    <AbsoluteValue Minimum="0" Maximum="3000">
+     <Input ID="0" Universe="2" Channel="135" LowerValue="1" UpperValue="26" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+    </AbsoluteValue>
+    <Function FadeIn="0" FadeOut="0" Duration="6">37</Function>
+    <Function FadeIn="0" FadeOut="0" Duration="6">44</Function>
+    <Function FadeIn="0" FadeOut="0" Duration="6">65</Function>
+    <Function FadeIn="0" FadeOut="0" Duration="6">68</Function>
+    <Function FadeIn="0" FadeOut="0" Duration="6">83</Function>
+    <Function FadeIn="0" FadeOut="0" Duration="6">84</Function>
+    <Function FadeIn="0" FadeOut="0" Duration="6">85</Function>
+    <Function FadeIn="0" FadeOut="0" Duration="6">86</Function>
+   </SpeedDial>
+   <SpeedDial Caption="FADE" ID="47">
+    <WindowState Visible="True" X="223" Y="655" Width="194" Height="147"/>
+    <Visibility>99</Visibility>
+    <Time>100</Time>
+    <AbsoluteValue Minimum="0" Maximum="3000">
+     <Input ID="0" Universe="3" Channel="17"/>
+    </AbsoluteValue>
+    <Function FadeIn="6" FadeOut="6" Duration="0">10</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">11</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">12</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">13</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">14</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">15</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">16</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">45</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">46</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">47</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">48</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">49</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">50</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">51</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">60</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">61</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">62</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">63</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">64</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">81</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">82</Function>
+   </SpeedDial>
+   <Frame Caption="LEVELS" ID="37">
+    <WindowState Visible="True" X="1267" Y="14" Width="446" Height="486"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>True</ShowHeader>
+    <ShowEnableButton>False</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Slider Caption="RGB DIMMER" ID="68" WidgetStyle="Slider" InvertedAppearance="false" CatchValues="true">
+     <WindowState Visible="True" X="152" Y="33" Width="64" Height="439"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Input ID="0" Universe="2" Channel="54"/>
+     <SliderMode ValueDisplayStyle="Exact" Monitor="true">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="0">
+      <Channel Fixture="6">0</Channel>
+     </Level>
+    </Slider>
+    <Slider Caption="PARS" ID="32" WidgetStyle="Slider" InvertedAppearance="false" CatchValues="true">
+     <WindowState Visible="True" X="10" Y="36" Width="64" Height="439"/>
+     <Input ID="0" Universe="2" Channel="48"/>
+     <SliderMode ValueDisplayStyle="Percentage" Monitor="true">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="0">
+      <Channel Fixture="4">0</Channel>
+      <Channel Fixture="5">0</Channel>
+      <Channel Fixture="10">0</Channel>
+      <Channel Fixture="11">0</Channel>
+      <Channel Fixture="12">0</Channel>
+      <Channel Fixture="13">0</Channel>
+      <Channel Fixture="14">0</Channel>
+     </Level>
+    </Slider>
+    <Slider Caption="MASTER" ID="36" WidgetStyle="Slider" InvertedAppearance="false" CatchValues="true">
+     <WindowState Visible="True" X="287" Y="33" Width="64" Height="439"/>
+     <Input ID="0" Universe="2" Channel="56"/>
+     <SliderMode ValueDisplayStyle="Percentage">GrandMaster</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="255"/>
+    </Slider>
+    <Slider Caption="MOVERS" ID="33" WidgetStyle="Slider" InvertedAppearance="false" CatchValues="true">
+     <WindowState Visible="True" X="82" Y="36" Width="64" Height="439"/>
+     <Input ID="0" Universe="2" Channel="49"/>
+     <SliderMode ValueDisplayStyle="Percentage" Monitor="true">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="0">
+      <Channel Fixture="0">5</Channel>
+      <Channel Fixture="1">5</Channel>
+      <Channel Fixture="2">5</Channel>
+      <Channel Fixture="3">5</Channel>
+     </Level>
+    </Slider>
+    <Slider Caption="STROBE" ID="66" WidgetStyle="Slider" InvertedAppearance="false" CatchValues="true">
+     <WindowState Visible="True" X="219" Y="33" Width="64" Height="439"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Input ID="0" Universe="2" Channel="55"/>
+     <SliderMode ValueDisplayStyle="Exact" Monitor="true">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="0">
+      <Channel Fixture="0">4</Channel>
+      <Channel Fixture="1">4</Channel>
+      <Channel Fixture="2">4</Channel>
+      <Channel Fixture="3">4</Channel>
+      <Channel Fixture="4">4</Channel>
+      <Channel Fixture="5">4</Channel>
+      <Channel Fixture="10">4</Channel>
+      <Channel Fixture="11">4</Channel>
+      <Channel Fixture="12">4</Channel>
+      <Channel Fixture="13">4</Channel>
+      <Channel Fixture="14">4</Channel>
+     </Level>
+    </Slider>
+   </Frame>
+   <Button Caption="FRONT GLOW" ID="0">
+    <WindowState Visible="True" X="1035" Y="357" Width="106" Height="106"/>
+    <Appearance>
+     <BackgroundColor>4282664004</BackgroundColor>
+    </Appearance>
+    <Function ID="24"/>
+    <Action>Toggle</Action>
+   </Button>
+   <Frame Caption="FLASH / STROBE" ID="14">
+    <WindowState Visible="True" X="648" Y="460" Width="374" Height="180"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>True</ShowHeader>
+    <ShowEnableButton>False</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="PARS FLASH" ID="102">
+     <WindowState Visible="True" X="10" Y="36" Width="111" Height="129"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294921471</BackgroundColor>
+     </Appearance>
+     <Function ID="81"/>
+     <Action Override="0" ForceLTP="0">Flash</Action>
+     <Input ID="0" Universe="2" Channel="137" LowerValue="104" UpperValue="104" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="STROBE" ID="16">
+     <WindowState Visible="True" X="248" Y="36" Width="111" Height="129"/>
+     <Appearance>
+      <BackgroundColor>4294907136</BackgroundColor>
+     </Appearance>
+     <Function ID="37"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="139" LowerValue="120" UpperValue="120" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="BACK WASH FLASH" ID="103">
+     <WindowState Visible="True" X="129" Y="36" Width="111" Height="129"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="82"/>
+     <Action Override="0" ForceLTP="0">Flash</Action>
+     <Input ID="0" Universe="2" Channel="164" LowerValue="234" UpperValue="234" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+   </Frame>
   </Frame>
  </VirtualConsole>
 </Workspace>

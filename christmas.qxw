@@ -1,0 +1,1975 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE Workspace>
+<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="VC">
+ <Creator>
+  <Name>Q Light Controller Plus</Name>
+  <Version>5.3.0</Version>
+  <Author>Kieran</Author>
+ </Creator>
+ <Engine>
+  <InputOutputMap>
+   <BeatGenerator BeatType="Internal" BPM="108"/>
+   <NetworkServer Type="Native" AutoStart="False" Name="QLC+_C0A80067" Password=""/>
+   <Universe Name="Universe 1" ID="0">
+    <Output Plugin="ArtNet" Name="192.168.0.104" UID="" Line="2">
+     <PluginParameters UniverseChannels="407" outputUni="1"/>
+    </Output>
+   </Universe>
+   <Universe Name="Universe 2" ID="1"/>
+   <Universe Name="Universe 3" ID="2">
+    <Input Plugin="MIDI" Name="input" UID="36864" Line="1" Profile="Akai APC Mini mk2"/>
+    <Feedback Plugin="MIDI" Name="input" UID="36864" Line="1"/>
+   </Universe>
+   <Universe Name="Universe 4" ID="3">
+    <Input Plugin="MIDI" Name="input" UID="36864" Line="1" Profile="DIY APC Encoder Extender"/>
+   </Universe>
+  </InputOutputMap>
+  <Fixture>
+   <Manufacturer>UKing</Manufacturer>
+   <Model>LED Spot Moving Head 100W</Model>
+   <Mode>9 Channel</Mode>
+   <ID>0</ID>
+   <Name>LEFT FRONT</Name>
+   <Universe>0</Universe>
+   <Address>0</Address>
+   <Channels>9</Channels>
+   <ExcludeFade>2,3,6,7,8</ExcludeFade>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>UKing</Manufacturer>
+   <Model>LED Spot Moving Head 100W</Model>
+   <Mode>9 Channel</Mode>
+   <ID>1</ID>
+   <Name>RIGHT FRONT</Name>
+   <Universe>0</Universe>
+   <Address>18</Address>
+   <Channels>9</Channels>
+   <ExcludeFade>2,3,6,7,8</ExcludeFade>
+   <Modifier Channel="0" Name="Invert"/>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>UKing</Manufacturer>
+   <Model>LED Spot Moving Head 100W</Model>
+   <Mode>9 Channel</Mode>
+   <ID>2</ID>
+   <Name>RIGHT BACK</Name>
+   <Universe>0</Universe>
+   <Address>27</Address>
+   <Channels>9</Channels>
+   <ExcludeFade>2,3,6,7,8</ExcludeFade>
+   <Modifier Channel="0" Name="Invert"/>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>UKing</Manufacturer>
+   <Model>LED Spot Moving Head 100W</Model>
+   <Mode>9 Channel</Mode>
+   <ID>3</ID>
+   <Name>LEFT BACK</Name>
+   <Universe>0</Universe>
+   <Address>9</Address>
+   <Channels>9</Channels>
+   <ExcludeFade>2,3,6,7,8</ExcludeFade>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>UKing</Manufacturer>
+   <Model>Par 36</Model>
+   <Mode>7 Channel</Mode>
+   <ID>4</ID>
+   <Name>PAR LEFT 1</Name>
+   <Universe>0</Universe>
+   <Address>167</Address>
+   <Channels>7</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>UKing</Manufacturer>
+   <Model>Par 36</Model>
+   <Mode>7 Channel</Mode>
+   <ID>5</ID>
+   <Name>PAR RIGHT 1</Name>
+   <Universe>0</Universe>
+   <Address>202</Address>
+   <Channels>7</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic RGB</Model>
+   <Mode>Dimmer RGB</Mode>
+   <ID>6</ID>
+   <Name>Generic RGB [7]</Name>
+   <Universe>0</Universe>
+   <Address>227</Address>
+   <Channels>4</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>UKING</Manufacturer>
+   <Model>ZQ01638</Model>
+   <Mode>Standard mode</Mode>
+   <ID>7</ID>
+   <Name>ZQ01638 [8]</Name>
+   <Universe>0</Universe>
+   <Address>399</Address>
+   <Channels>8</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Default</Manufacturer>
+   <Model>19PCS Focusing Moving Head Wash Light</Model>
+   <Mode>16CH</Mode>
+   <ID>8</ID>
+   <Name>19PCS Focusing Moving Head Wash Light [9]</Name>
+   <Universe>0</Universe>
+   <Address>100</Address>
+   <Channels>16</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Default</Manufacturer>
+   <Model>19PCS Focusing Moving Head Wash Light</Model>
+   <Mode>16CH</Mode>
+   <ID>9</ID>
+   <Name>19PCS Focusing Moving Head Wash Light [10]</Name>
+   <Universe>0</Universe>
+   <Address>76</Address>
+   <Channels>16</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>UKing</Manufacturer>
+   <Model>Par 36</Model>
+   <Mode>7 Channel</Mode>
+   <ID>10</ID>
+   <Name>PAR LEFT 2</Name>
+   <Universe>0</Universe>
+   <Address>174</Address>
+   <Channels>7</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>UKing</Manufacturer>
+   <Model>Par 36</Model>
+   <Mode>7 Channel</Mode>
+   <ID>11</ID>
+   <Name>PAR LEFT 3</Name>
+   <Universe>0</Universe>
+   <Address>181</Address>
+   <Channels>7</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>UKing</Manufacturer>
+   <Model>Par 36</Model>
+   <Mode>7 Channel</Mode>
+   <ID>12</ID>
+   <Name>PAR LEFT 4</Name>
+   <Universe>0</Universe>
+   <Address>188</Address>
+   <Channels>7</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>UKing</Manufacturer>
+   <Model>Par 36</Model>
+   <Mode>7 Channel</Mode>
+   <ID>13</ID>
+   <Name>PAR LEFT 5</Name>
+   <Universe>0</Universe>
+   <Address>195</Address>
+   <Channels>7</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>UKing</Manufacturer>
+   <Model>Par 36</Model>
+   <Mode>7 Channel</Mode>
+   <ID>14</ID>
+   <Name>PAR RIGHT 2</Name>
+   <Universe>0</Universe>
+   <Address>209</Address>
+   <Channels>7</Channels>
+  </Fixture>
+  <FixtureGroup ID="0">
+   <Name>MOVING HEADS</Name>
+   <Size X="6" Y="9"/>
+   <Head X="1" Y="6" Fixture="1">0</Head>
+   <Head X="3" Y="6" Fixture="0">0</Head>
+   <Head X="0" Y="7" Fixture="2">0</Head>
+   <Head X="5" Y="8" Fixture="3">0</Head>
+  </FixtureGroup>
+  <FixtureGroup ID="1">
+   <Name>PARS - LEFT TO RIGHT</Name>
+   <Size X="7" Y="1"/>
+   <Head X="0" Y="0" Fixture="4">0</Head>
+   <Head X="1" Y="0" Fixture="10">0</Head>
+   <Head X="2" Y="0" Fixture="11">0</Head>
+   <Head X="3" Y="0" Fixture="12">0</Head>
+   <Head X="4" Y="0" Fixture="13">0</Head>
+   <Head X="5" Y="0" Fixture="5">0</Head>
+   <Head X="6" Y="0" Fixture="14">0</Head>
+  </FixtureGroup>
+  <Function ID="0" Type="Scene" Name="Default">
+   <Speed FadeIn="1000" FadeOut="1000" Duration="0"/>
+   <FixtureVal ID="4">0,255,1,255,2,255,3,255,4,0,5,0,6,0</FixtureVal>
+   <FixtureVal ID="10">0,255,1,255,2,255,3,255,4,0,5,0,6,0</FixtureVal>
+   <FixtureVal ID="11">0,255,1,255,2,255,3,255,4,0,5,0,6,0</FixtureVal>
+   <FixtureVal ID="12">0,255,1,255,2,255,3,255,4,0,5,0,6,0</FixtureVal>
+   <FixtureVal ID="13">0,255,1,255,2,255,3,255,4,0,5,0,6,0</FixtureVal>
+   <FixtureVal ID="5">0,255,1,255,2,255,3,255,4,0,5,0,6,0</FixtureVal>
+   <FixtureVal ID="14">0,255,1,255,2,255,3,255,4,0,5,0,6,0</FixtureVal>
+   <FixtureVal ID="0">0,128,1,49,2,45,3,0,4,0,5,255</FixtureVal>
+   <FixtureVal ID="1">0,59,1,49,2,45,3,0,4,0,5,255</FixtureVal>
+   <FixtureVal ID="2">0,39,1,49,2,45,3,0,4,0,5,255</FixtureVal>
+   <FixtureVal ID="3">0,126,1,49,2,45,3,0,4,0,5,255</FixtureVal>
+  </Function>
+  <Function ID="1" Type="EFX" Name="Ceiling circle">
+   <Fixture>
+    <ID>0</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>0</StartOffset>
+   </Fixture>
+   <Fixture>
+    <ID>1</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Backward</Direction>
+    <StartOffset>0</StartOffset>
+   </Fixture>
+   <Fixture>
+    <ID>2</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Backward</Direction>
+    <StartOffset>0</StartOffset>
+   </Fixture>
+   <Fixture>
+    <ID>3</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>0</StartOffset>
+   </Fixture>
+   <PropagationMode>Parallel</PropagationMode>
+   <Speed FadeIn="0" FadeOut="0" Duration="12666"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm>Circle</Algorithm>
+   <Width>79</Width>
+   <Height>5</Height>
+   <Rotation>0</Rotation>
+   <StartOffset>0</StartOffset>
+   <IsRelative>0</IsRelative>
+   <DimmerControl>0</DimmerControl>
+   <Axis Name="X">
+    <Offset>128</Offset>
+    <Frequency>2</Frequency>
+    <Phase>90</Phase>
+   </Axis>
+   <Axis Name="Y">
+    <Offset>0</Offset>
+    <Frequency>3</Frequency>
+    <Phase>0</Phase>
+   </Axis>
+  </Function>
+  <Function ID="2" Type="Chaser" Name="New Chaser 2">
+   <Speed FadeIn="0" FadeOut="0" Duration="1000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Default" FadeOut="Default" Duration="Common"/>
+  </Function>
+  <Function ID="3" Type="Scene" Name="New Scene 3">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+  </Function>
+  <Function ID="4" Type="Chaser" Name="New Chaser 4">
+   <Speed FadeIn="0" FadeOut="0" Duration="1000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Default" FadeOut="Default" Duration="Common"/>
+  </Function>
+  <Function ID="5" Type="EFX" Name="New EFX 5">
+   <PropagationMode>Parallel</PropagationMode>
+   <Speed FadeIn="0" FadeOut="0" Duration="20000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm>Circle</Algorithm>
+   <Width>127</Width>
+   <Height>127</Height>
+   <Rotation>0</Rotation>
+   <StartOffset>0</StartOffset>
+   <IsRelative>0</IsRelative>
+   <DimmerControl>0</DimmerControl>
+   <Axis Name="X">
+    <Offset>127</Offset>
+    <Frequency>2</Frequency>
+    <Phase>90</Phase>
+   </Axis>
+   <Axis Name="Y">
+    <Offset>127</Offset>
+    <Frequency>3</Frequency>
+    <Phase>0</Phase>
+   </Axis>
+  </Function>
+  <Function ID="6" Type="RGBMatrix" Name="New RGB Matrix 6">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Strobe</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>1</FixtureGroup>
+  </Function>
+  <Function ID="7" Type="RGBMatrix" Name="New RGB Matrix 7">
+   <Speed FadeIn="0" FadeOut="0" Duration="70"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Strobe</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>1</FixtureGroup>
+   <Property Name="frequency" Value="4"/>
+  </Function>
+  <Function ID="8" Type="RGBMatrix" Name="New RGB Matrix 8">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Strobe</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>1</FixtureGroup>
+  </Function>
+  <Function ID="9" Type="RGBMatrix" Name="New RGB Matrix 9">
+   <Speed FadeIn="0" FadeOut="0" Duration="50"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Strobe</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>1</FixtureGroup>
+   <Property Name="frequency" Value="2"/>
+  </Function>
+  <Function ID="10" Type="Scene" Name="HOUSE">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="4">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,54,3,0,4,0,5,255,6,200,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,54,3,0,4,0,5,255,6,200,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,54,3,0,4,0,5,255,6,200,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,54,3,0,4,0,5,255,6,200,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="11" Type="Scene" Name="CHANGEOVER">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="4">0,60,1,0,2,20,3,180,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,60,1,0,2,20,3,180,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,60,1,0,2,20,3,180,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,60,1,0,2,20,3,180,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,60,1,0,2,20,3,180,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,60,1,0,2,20,3,180,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,60,1,0,2,20,3,180,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,35,3,0,4,0,5,0,6,200,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,35,3,0,4,0,5,0,6,200,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,35,3,0,4,0,5,0,6,200,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,35,3,0,4,0,5,0,6,200,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="12" Type="Scene" Name="MC / HOST">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="4">0,190,1,255,2,190,3,130,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,190,1,255,2,190,3,130,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,190,1,255,2,190,3,130,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,190,1,255,2,190,3,130,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,190,1,255,2,190,3,130,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,190,1,255,2,190,3,130,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,190,1,255,2,190,3,130,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,0,3,0,4,0,5,230,6,120,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,0,3,0,4,0,5,230,6,120,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,0,3,0,4,0,5,230,6,120,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,0,3,0,4,0,5,230,6,120,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="13" Type="Scene" Name="ACOUSTIC">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="4">0,150,1,255,2,120,3,10,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,150,1,255,2,120,3,10,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,150,1,255,2,120,3,10,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,150,1,255,2,120,3,10,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,150,1,255,2,120,3,10,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,150,1,255,2,120,3,10,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,150,1,255,2,120,3,10,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,55,3,0,4,0,5,255,6,200,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,55,3,0,4,0,5,255,6,200,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,55,3,0,4,0,5,255,6,200,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,55,3,0,4,0,5,255,6,200,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="14" Type="Scene" Name="COLOUR CHILL">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="4">0,160,1,220,2,0,3,200,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,160,1,0,2,140,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,160,1,220,2,0,3,200,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,160,1,0,2,140,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,160,1,220,2,0,3,200,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,160,1,0,2,140,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,160,1,220,2,0,3,200,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,65,3,0,4,0,5,210,6,220,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,65,3,0,4,0,5,210,6,220,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,65,3,0,4,0,5,210,6,220,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,65,3,0,4,0,5,210,6,220,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="15" Type="Scene" Name="PARTY">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="4">0,200,1,255,2,0,3,120,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,200,1,130,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,200,1,255,2,0,3,120,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,200,1,130,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,200,1,255,2,0,3,120,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,200,1,130,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,200,1,255,2,0,3,120,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,75,3,11,4,0,5,255,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,75,3,11,4,0,5,255,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,75,3,11,4,0,5,255,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,75,3,11,4,0,5,255,6,80,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="16" Type="Scene" Name="WHITE OUT">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="4">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,0,3,0,4,0,5,255,6,0,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,0,3,0,4,0,5,255,6,0,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,0,3,0,4,0,5,255,6,0,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,0,3,0,4,0,5,255,6,0,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="17" Type="Scene" Name="BLACKOUT">
+   <Speed FadeIn="300" FadeOut="300" Duration="0"/>
+   <FixtureVal ID="4">0,0,4,0</FixtureVal>
+   <FixtureVal ID="10">0,0,4,0</FixtureVal>
+   <FixtureVal ID="11">0,0,4,0</FixtureVal>
+   <FixtureVal ID="12">0,0,4,0</FixtureVal>
+   <FixtureVal ID="13">0,0,4,0</FixtureVal>
+   <FixtureVal ID="5">0,0,4,0</FixtureVal>
+   <FixtureVal ID="14">0,0,4,0</FixtureVal>
+   <FixtureVal ID="0">4,0,5,0</FixtureVal>
+   <FixtureVal ID="1">4,0,5,0</FixtureVal>
+   <FixtureVal ID="2">4,0,5,0</FixtureVal>
+   <FixtureVal ID="3">4,0,5,0</FixtureVal>
+  </Function>
+  <Function ID="18" Type="RGBMatrix" Name="New RGB Matrix 18">
+   <Speed FadeIn="0" FadeOut="0" Duration="50"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Stripes</Algorithm>
+   <Color Index="0">4278255360</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>1</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+  </Function>
+  <Function ID="19" Type="EFX" Name="Circle Relative">
+   <Fixture>
+    <ID>1</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>0</StartOffset>
+   </Fixture>
+   <Fixture>
+    <ID>0</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>0</StartOffset>
+   </Fixture>
+   <Fixture>
+    <ID>2</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>0</StartOffset>
+   </Fixture>
+   <Fixture>
+    <ID>3</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>0</StartOffset>
+   </Fixture>
+   <PropagationMode>Parallel</PropagationMode>
+   <Speed FadeIn="0" FadeOut="0" Duration="15"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm>Eight</Algorithm>
+   <Width>127</Width>
+   <Height>127</Height>
+   <Rotation>0</Rotation>
+   <StartOffset>0</StartOffset>
+   <IsRelative>1</IsRelative>
+   <DimmerControl>0</DimmerControl>
+   <Axis Name="X">
+    <Offset>127</Offset>
+    <Frequency>2</Frequency>
+    <Phase>90</Phase>
+   </Axis>
+   <Axis Name="Y">
+    <Offset>127</Offset>
+    <Frequency>3</Frequency>
+    <Phase>0</Phase>
+   </Axis>
+  </Function>
+  <Function ID="20" Type="EFX" Name="MH SLOW CIRCLE">
+   <Fixture>
+    <ID>0</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>0</StartOffset>
+   </Fixture>
+   <Fixture>
+    <ID>1</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>90</StartOffset>
+   </Fixture>
+   <Fixture>
+    <ID>2</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>180</StartOffset>
+   </Fixture>
+   <Fixture>
+    <ID>3</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>270</StartOffset>
+   </Fixture>
+   <PropagationMode>Parallel</PropagationMode>
+   <Speed FadeIn="1500" FadeOut="1000" Duration="12666"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm>Circle</Algorithm>
+   <Width>119</Width>
+   <Height>63</Height>
+   <Rotation>0</Rotation>
+   <StartOffset>9</StartOffset>
+   <IsRelative>1</IsRelative>
+   <DimmerControl>0</DimmerControl>
+   <Axis Name="X">
+    <Offset>127</Offset>
+    <Frequency>2</Frequency>
+    <Phase>90</Phase>
+   </Axis>
+   <Axis Name="Y">
+    <Offset>127</Offset>
+    <Frequency>3</Frequency>
+    <Phase>270</Phase>
+   </Axis>
+  </Function>
+  <Function ID="21" Type="EFX" Name="MH SWEEP">
+   <Fixture>
+    <ID>0</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>0</StartOffset>
+   </Fixture>
+   <Fixture>
+    <ID>1</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>180</StartOffset>
+   </Fixture>
+   <Fixture>
+    <ID>2</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>0</StartOffset>
+   </Fixture>
+   <Fixture>
+    <ID>3</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>180</StartOffset>
+   </Fixture>
+   <PropagationMode>Parallel</PropagationMode>
+   <Speed FadeIn="1000" FadeOut="1000" Duration="12666"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm>Eight</Algorithm>
+   <Width>77</Width>
+   <Height>28</Height>
+   <Rotation>0</Rotation>
+   <StartOffset>0</StartOffset>
+   <IsRelative>1</IsRelative>
+   <DimmerControl>0</DimmerControl>
+   <Axis Name="X">
+    <Offset>127</Offset>
+    <Frequency>2</Frequency>
+    <Phase>90</Phase>
+   </Axis>
+   <Axis Name="Y">
+    <Offset>127</Offset>
+    <Frequency>3</Frequency>
+    <Phase>270</Phase>
+   </Axis>
+  </Function>
+  <Function ID="22" Type="EFX" Name="MH PARTY CIRCLE">
+   <Fixture>
+    <ID>0</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>0</StartOffset>
+   </Fixture>
+   <Fixture>
+    <ID>1</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>90</StartOffset>
+   </Fixture>
+   <Fixture>
+    <ID>2</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>180</StartOffset>
+   </Fixture>
+   <Fixture>
+    <ID>3</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>270</StartOffset>
+   </Fixture>
+   <PropagationMode>Parallel</PropagationMode>
+   <Speed FadeIn="500" FadeOut="500" Duration="12666"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm>Circle</Algorithm>
+   <Width>70</Width>
+   <Height>50</Height>
+   <Rotation>0</Rotation>
+   <StartOffset>0</StartOffset>
+   <IsRelative>1</IsRelative>
+   <DimmerControl>0</DimmerControl>
+   <Axis Name="X">
+    <Offset>0</Offset>
+    <Frequency>2</Frequency>
+    <Phase>90</Phase>
+   </Axis>
+   <Axis Name="Y">
+    <Offset>0</Offset>
+    <Frequency>3</Frequency>
+    <Phase>270</Phase>
+   </Axis>
+  </Function>
+  <Function ID="23" Type="EFX" Name="New EFX 23">
+   <Fixture>
+    <ID>9</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>0</StartOffset>
+   </Fixture>
+   <Fixture>
+    <ID>8</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>0</StartOffset>
+   </Fixture>
+   <PropagationMode>Parallel</PropagationMode>
+   <Speed FadeIn="0" FadeOut="0" Duration="20000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm>Circle</Algorithm>
+   <Width>127</Width>
+   <Height>127</Height>
+   <Rotation>0</Rotation>
+   <StartOffset>0</StartOffset>
+   <IsRelative>0</IsRelative>
+   <DimmerControl>0</DimmerControl>
+   <Axis Name="X">
+    <Offset>127</Offset>
+    <Frequency>2</Frequency>
+    <Phase>90</Phase>
+   </Axis>
+   <Axis Name="Y">
+    <Offset>127</Offset>
+    <Frequency>3</Frequency>
+    <Phase>0</Phase>
+   </Axis>
+  </Function>
+  <Function ID="24" Type="Scene" Name="FRONT GLOW">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="6">0,50,1,7</FixtureVal>
+  </Function>
+  <Function ID="25" Type="Scene" Name="POS FRONT FL">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,129,1,43,3,1</FixtureVal>
+  </Function>
+  <Function ID="26" Type="Scene" Name="POS DRUMMER">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,127,1,19</FixtureVal>
+  </Function>
+  <Function ID="30" Type="Scene" Name="CHASE RED">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">0,230,1,255,2,0,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,230,1,255,2,0,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,230,1,255,2,0,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,230,1,255,2,0,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,230,1,255,2,0,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,230,1,255,2,0,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,230,1,255,2,0,3,0,4,0,5,0</FixtureVal>
+  </Function>
+  <Function ID="31" Type="Scene" Name="CHASE MAGENTA">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">0,230,1,255,2,0,3,220,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,230,1,255,2,0,3,220,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,230,1,255,2,0,3,220,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,230,1,255,2,0,3,220,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,230,1,255,2,0,3,220,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,230,1,255,2,0,3,220,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,230,1,255,2,0,3,220,4,0,5,0</FixtureVal>
+  </Function>
+  <Function ID="32" Type="Scene" Name="CHASE BLUE">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">0,230,1,0,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,230,1,0,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,230,1,0,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,230,1,0,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,230,1,0,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,230,1,0,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,230,1,0,2,0,3,255,4,0,5,0</FixtureVal>
+  </Function>
+  <Function ID="33" Type="Scene" Name="CHASE CYAN">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">0,230,1,0,2,160,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,230,1,0,2,160,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,230,1,0,2,160,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,230,1,0,2,160,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,230,1,0,2,160,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,230,1,0,2,160,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,230,1,0,2,160,3,255,4,0,5,0</FixtureVal>
+  </Function>
+  <Function ID="34" Type="Chaser" Name="PAR COLOUR CHASE">
+   <Speed FadeIn="0" FadeOut="0" Duration="700"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="350" FadeOut="0">30</Step>
+   <Step Number="1" FadeIn="0" Hold="350" FadeOut="0">31</Step>
+   <Step Number="2" FadeIn="0" Hold="350" FadeOut="0">32</Step>
+   <Step Number="3" FadeIn="0" Hold="350" FadeOut="0">33</Step>
+  </Function>
+  <Function ID="35" Type="Scene" Name="STROBE ON">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">0,255,1,255,2,255,3,255,4,200,5,0</FixtureVal>
+   <FixtureVal ID="10">0,255,1,255,2,255,3,255,4,200,5,0</FixtureVal>
+   <FixtureVal ID="11">0,255,1,255,2,255,3,255,4,200,5,0</FixtureVal>
+   <FixtureVal ID="12">0,255,1,255,2,255,3,255,4,200,5,0</FixtureVal>
+   <FixtureVal ID="13">0,255,1,255,2,255,3,255,4,200,5,0</FixtureVal>
+   <FixtureVal ID="5">0,255,1,255,2,255,3,255,4,200,5,0</FixtureVal>
+   <FixtureVal ID="14">0,255,1,255,2,255,3,255,4,200,5,0</FixtureVal>
+   <FixtureVal ID="0">2,0,3,0,4,160,5,255</FixtureVal>
+   <FixtureVal ID="1">2,0,3,0,4,160,5,255</FixtureVal>
+   <FixtureVal ID="2">2,0,3,0,4,160,5,255</FixtureVal>
+   <FixtureVal ID="3">2,0,3,0,4,160,5,255</FixtureVal>
+  </Function>
+  <Function ID="36" Type="Scene" Name="STROBE OFF">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">0,0,4,0</FixtureVal>
+   <FixtureVal ID="10">0,0,4,0</FixtureVal>
+   <FixtureVal ID="11">0,0,4,0</FixtureVal>
+   <FixtureVal ID="12">0,0,4,0</FixtureVal>
+   <FixtureVal ID="13">0,0,4,0</FixtureVal>
+   <FixtureVal ID="5">0,0,4,0</FixtureVal>
+   <FixtureVal ID="14">0,0,4,0</FixtureVal>
+   <FixtureVal ID="0">4,0,5,0</FixtureVal>
+   <FixtureVal ID="1">4,0,5,0</FixtureVal>
+   <FixtureVal ID="2">4,0,5,0</FixtureVal>
+   <FixtureVal ID="3">4,0,5,0</FixtureVal>
+  </Function>
+  <Function ID="37" Type="Chaser" Name="STROBE">
+   <Speed FadeIn="0" FadeOut="0" Duration="3000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="180" FadeOut="0">35</Step>
+   <Step Number="1" FadeIn="0" Hold="180" FadeOut="0">36</Step>
+  </Function>
+  <Function ID="40" Type="Scene" Name="POS FRONT SPOT">
+   <Speed FadeIn="1200" FadeOut="1200" Duration="0"/>
+   <FixtureVal ID="0">0,107,1,44</FixtureVal>
+   <FixtureVal ID="1">0,128,1,57</FixtureVal>
+   <FixtureVal ID="2">0,175,1,36</FixtureVal>
+   <FixtureVal ID="3">0,24,1,57</FixtureVal>
+  </Function>
+  <Function ID="41" Type="Scene" Name="POS WIDE BAND">
+   <Speed FadeIn="1200" FadeOut="1200" Duration="0"/>
+   <FixtureVal ID="0">0,124,1,0</FixtureVal>
+   <FixtureVal ID="1">0,196,1,0</FixtureVal>
+   <FixtureVal ID="2">0,214,1,33</FixtureVal>
+   <FixtureVal ID="3">0,147,1,0</FixtureVal>
+  </Function>
+  <Function ID="42" Type="Scene" Name="POS BACKLINE">
+   <Speed FadeIn="1200" FadeOut="1200" Duration="0"/>
+   <FixtureVal ID="0">0,145,1,85</FixtureVal>
+   <FixtureVal ID="1">0,70,1,85</FixtureVal>
+   <FixtureVal ID="2">0,30,1,85</FixtureVal>
+   <FixtureVal ID="3">0,140,1,85</FixtureVal>
+  </Function>
+  <Function ID="43" Type="Scene" Name="POS CROWD">
+   <Speed FadeIn="1200" FadeOut="1200" Duration="0"/>
+   <FixtureVal ID="0">0,255,1,200</FixtureVal>
+   <FixtureVal ID="1">0,110,1,46</FixtureVal>
+   <FixtureVal ID="2">0,144,1,255</FixtureVal>
+   <FixtureVal ID="3">0,10,1,21</FixtureVal>
+  </Function>
+  <Function ID="44" Type="EFX" Name="CROWD SWEEP">
+   <Fixture>
+    <ID>0</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>0</StartOffset>
+   </Fixture>
+   <Fixture>
+    <ID>1</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>180</StartOffset>
+   </Fixture>
+   <Fixture>
+    <ID>2</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>0</StartOffset>
+   </Fixture>
+   <Fixture>
+    <ID>3</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>180</StartOffset>
+   </Fixture>
+   <PropagationMode>Parallel</PropagationMode>
+   <Speed FadeIn="1500" FadeOut="1000" Duration="3000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm>Line</Algorithm>
+   <Width>100</Width>
+   <Height>15</Height>
+   <Rotation>0</Rotation>
+   <StartOffset>0</StartOffset>
+   <IsRelative>1</IsRelative>
+   <DimmerControl>0</DimmerControl>
+   <Axis Name="X">
+    <Offset>127</Offset>
+    <Frequency>2</Frequency>
+    <Phase>90</Phase>
+   </Axis>
+   <Axis Name="Y">
+    <Offset>127</Offset>
+    <Frequency>3</Frequency>
+    <Phase>270</Phase>
+   </Axis>
+  </Function>
+  <Function ID="45" Type="Scene" Name="ROCK">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="4">0,210,1,255,2,0,3,20,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,210,1,0,2,30,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,210,1,255,2,0,3,20,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,210,1,0,2,30,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,210,1,255,2,0,3,20,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,210,1,0,2,30,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,210,1,255,2,0,3,20,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,15,3,0,4,0,5,255,6,100,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,15,3,0,4,0,5,255,6,100,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,35,3,0,4,0,5,255,6,100,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,35,3,0,4,0,5,255,6,100,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="46" Type="Scene" Name="OCEAN">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="4">0,170,1,0,2,180,3,200,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,170,1,0,2,180,3,200,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,170,1,0,2,180,3,200,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,170,1,0,2,180,3,200,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,170,1,0,2,180,3,200,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,170,1,0,2,180,3,200,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,170,1,0,2,180,3,200,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,65,3,0,4,0,5,230,6,160,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,65,3,0,4,0,5,230,6,160,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,25,3,0,4,0,5,230,6,160,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,25,3,0,4,0,5,230,6,160,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="47" Type="Scene" Name="PURPLE HAZE">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="4">0,180,1,130,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,180,1,130,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,180,1,130,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,180,1,130,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,180,1,130,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,180,1,130,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,180,1,130,2,0,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,75,3,19,4,0,5,240,6,140,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,75,3,19,4,0,5,240,6,140,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,75,3,19,4,0,5,240,6,140,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,75,3,19,4,0,5,240,6,140,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="48" Type="Scene" Name="SUNSET">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="4">0,190,1,255,2,80,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,190,1,255,2,0,3,140,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,190,1,255,2,80,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,190,1,255,2,0,3,140,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,190,1,255,2,80,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,190,1,255,2,0,3,140,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,190,1,255,2,80,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,55,3,0,4,0,5,240,6,140,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,55,3,0,4,0,5,240,6,140,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,75,3,0,4,0,5,240,6,140,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,75,3,0,4,0,5,240,6,140,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="49" Type="Scene" Name="BLINDER">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="4">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,255,1,255,2,255,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">4,0,5,0</FixtureVal>
+   <FixtureVal ID="1">4,0,5,0</FixtureVal>
+   <FixtureVal ID="2">4,0,5,0</FixtureVal>
+   <FixtureVal ID="3">4,0,5,0</FixtureVal>
+  </Function>
+  <Function ID="50" Type="Scene" Name="ENCORE">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="4">0,200,1,255,2,200,3,140,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,200,1,255,2,200,3,140,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,200,1,255,2,200,3,140,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,200,1,255,2,200,3,140,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,200,1,255,2,200,3,140,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,200,1,255,2,200,3,140,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,200,1,255,2,200,3,140,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,0,3,0,4,0,5,255,6,120,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,0,3,0,4,0,5,255,6,120,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,0,3,0,4,0,5,255,6,120,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,0,3,0,4,0,5,255,6,120,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="51" Type="Scene" Name="WALKOUT">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="4">0,70,1,255,2,110,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,70,1,255,2,110,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,70,1,255,2,110,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,70,1,255,2,110,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,70,1,255,2,110,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,70,1,255,2,110,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,70,1,255,2,110,3,0,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,45,3,0,4,0,5,0,6,200,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,45,3,0,4,0,5,0,6,200,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,45,3,0,4,0,5,0,6,200,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,45,3,0,4,0,5,0,6,200,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="60" Type="Scene" Name="HOLLY RED">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="4">0,230,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,230,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,230,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,230,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,230,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,230,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,230,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,15,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,15,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,15,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,15,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="61" Type="Scene" Name="EVERGREEN">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="4">0,230,1,0,2,215,3,28,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,230,1,0,2,215,3,28,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,230,1,0,2,215,3,28,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,230,1,0,2,215,3,28,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,230,1,0,2,215,3,28,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,230,1,0,2,215,3,28,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,230,1,0,2,215,3,28,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,0,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,0,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,0,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,0,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="62" Type="Scene" Name="CANDLELIGHT">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="4">0,180,1,255,2,148,3,24,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,180,1,255,2,148,3,24,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,180,1,255,2,148,3,24,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,180,1,255,2,148,3,24,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,180,1,255,2,148,3,24,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,180,1,255,2,148,3,24,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,180,1,255,2,148,3,24,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,0,3,0,4,0,5,165,6,140,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,0,3,0,4,0,5,165,6,140,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,0,3,0,4,0,5,165,6,140,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,0,3,0,4,0,5,165,6,140,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="63" Type="Scene" Name="FRESH SNOW">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="4">0,120,1,175,2,218,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,120,1,175,2,218,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,120,1,175,2,218,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,120,1,175,2,218,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,120,1,175,2,218,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,120,1,175,2,218,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,120,1,175,2,218,3,255,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,0,3,0,4,0,5,165,6,140,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,0,3,0,4,0,5,165,6,140,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,0,3,0,4,0,5,165,6,140,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,0,3,0,4,0,5,165,6,140,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="64" Type="Scene" Name="HOLLY MIX">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="4">0,220,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,220,1,0,2,215,3,28,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,220,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,220,1,0,2,215,3,28,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,220,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,220,1,0,2,215,3,28,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,220,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,0,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,15,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,0,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,15,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="65" Type="Chaser" Name="TREE LIGHTS">
+   <Speed FadeIn="0" FadeOut="0" Duration="3000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="300" FadeOut="0">69</Step>
+   <Step Number="1" FadeIn="0" Hold="300" FadeOut="0">70</Step>
+   <Step Number="2" FadeIn="0" Hold="300" FadeOut="0">71</Step>
+   <Step Number="3" FadeIn="0" Hold="300" FadeOut="0">70</Step>
+  </Function>
+  <Function ID="66" Type="Scene" Name="STRIPES A">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">0,220,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,220,1,255,2,244,3,220,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,220,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,220,1,255,2,244,3,220,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,220,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,220,1,255,2,244,3,220,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,220,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,0,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,15,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,0,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,15,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="67" Type="Scene" Name="STRIPES B">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">0,220,1,255,2,244,3,220,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,220,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,220,1,255,2,244,3,220,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,220,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,220,1,255,2,244,3,220,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,220,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,220,1,255,2,244,3,220,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,15,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,0,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,15,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,0,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="68" Type="Chaser" Name="CANDY CANE">
+   <Speed FadeIn="0" FadeOut="0" Duration="3000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="300" FadeOut="0">66</Step>
+   <Step Number="1" FadeIn="0" Hold="300" FadeOut="0">67</Step>
+  </Function>
+  <Function ID="69" Type="Scene" Name="TREE RED">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">0,230,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,230,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,230,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,230,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,230,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,230,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,230,1,255,2,0,3,4,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,15,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,15,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,15,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,15,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="70" Type="Scene" Name="TREE GOLD">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">0,230,1,255,2,148,3,24,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,230,1,255,2,148,3,24,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,230,1,255,2,148,3,24,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,230,1,255,2,148,3,24,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,230,1,255,2,148,3,24,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,230,1,255,2,148,3,24,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,230,1,255,2,148,3,24,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,0,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,0,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,0,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,0,3,0,4,0,5,165,6,80,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="71" Type="Scene" Name="TREE GREEN">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">0,180,1,0,2,215,3,28,4,0,5,0</FixtureVal>
+   <FixtureVal ID="10">0,180,1,0,2,215,3,28,4,0,5,0</FixtureVal>
+   <FixtureVal ID="11">0,180,1,0,2,215,3,28,4,0,5,0</FixtureVal>
+   <FixtureVal ID="12">0,180,1,0,2,215,3,28,4,0,5,0</FixtureVal>
+   <FixtureVal ID="13">0,180,1,0,2,215,3,28,4,0,5,0</FixtureVal>
+   <FixtureVal ID="5">0,180,1,0,2,215,3,28,4,0,5,0</FixtureVal>
+   <FixtureVal ID="14">0,180,1,0,2,215,3,28,4,0,5,0</FixtureVal>
+   <FixtureVal ID="0">2,0,3,0,4,0,5,165,6,140,7,0,8,0</FixtureVal>
+   <FixtureVal ID="1">2,0,3,0,4,0,5,165,6,140,7,0,8,0</FixtureVal>
+   <FixtureVal ID="2">2,0,3,0,4,0,5,165,6,140,7,0,8,0</FixtureVal>
+   <FixtureVal ID="3">2,0,3,0,4,0,5,165,6,140,7,0,8,0</FixtureVal>
+  </Function>
+  <Function ID="72" Type="Scene" Name="GOBO OPEN">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">3,0</FixtureVal>
+   <FixtureVal ID="1">3,0</FixtureVal>
+   <FixtureVal ID="2">3,0</FixtureVal>
+   <FixtureVal ID="3">3,0</FixtureVal>
+  </Function>
+  <Function ID="73" Type="Scene" Name="GOBO 1">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">3,11</FixtureVal>
+   <FixtureVal ID="1">3,11</FixtureVal>
+   <FixtureVal ID="2">3,11</FixtureVal>
+   <FixtureVal ID="3">3,11</FixtureVal>
+  </Function>
+  <Function ID="74" Type="Scene" Name="GOBO 2">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">3,19</FixtureVal>
+   <FixtureVal ID="1">3,19</FixtureVal>
+   <FixtureVal ID="2">3,19</FixtureVal>
+   <FixtureVal ID="3">3,19</FixtureVal>
+  </Function>
+  <Function ID="75" Type="Scene" Name="GOBO 3">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">3,27</FixtureVal>
+   <FixtureVal ID="1">3,27</FixtureVal>
+   <FixtureVal ID="2">3,27</FixtureVal>
+   <FixtureVal ID="3">3,27</FixtureVal>
+  </Function>
+  <Function ID="76" Type="Scene" Name="GOBO 4">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">3,35</FixtureVal>
+   <FixtureVal ID="1">3,35</FixtureVal>
+   <FixtureVal ID="2">3,35</FixtureVal>
+   <FixtureVal ID="3">3,35</FixtureVal>
+  </Function>
+  <Function ID="77" Type="Scene" Name="GOBO 5">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">3,43</FixtureVal>
+   <FixtureVal ID="1">3,43</FixtureVal>
+   <FixtureVal ID="2">3,43</FixtureVal>
+   <FixtureVal ID="3">3,43</FixtureVal>
+  </Function>
+  <Function ID="78" Type="Scene" Name="GOBO 6">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">3,51</FixtureVal>
+   <FixtureVal ID="1">3,51</FixtureVal>
+   <FixtureVal ID="2">3,51</FixtureVal>
+   <FixtureVal ID="3">3,51</FixtureVal>
+  </Function>
+  <Function ID="79" Type="Chaser" Name="PAR FADE">
+   <Speed FadeIn="2000" FadeOut="0" Duration="2000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">80</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">81</Step>
+  </Function>
+  <Function ID="80" Type="Scene" Name="PAR FADE DIM">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">0,0</FixtureVal>
+   <FixtureVal ID="10">0,0</FixtureVal>
+   <FixtureVal ID="11">0,0</FixtureVal>
+   <FixtureVal ID="12">0,0</FixtureVal>
+   <FixtureVal ID="13">0,0</FixtureVal>
+   <FixtureVal ID="5">0,0</FixtureVal>
+   <FixtureVal ID="14">0,0</FixtureVal>
+  </Function>
+  <Function ID="81" Type="Scene" Name="PAR FADE FULL">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="4">0,255</FixtureVal>
+   <FixtureVal ID="10">0,255</FixtureVal>
+   <FixtureVal ID="11">0,255</FixtureVal>
+   <FixtureVal ID="12">0,255</FixtureVal>
+   <FixtureVal ID="13">0,255</FixtureVal>
+   <FixtureVal ID="5">0,255</FixtureVal>
+   <FixtureVal ID="14">0,255</FixtureVal>
+  </Function>
+  <Function ID="82" Type="Scene" Name="BACK WASH FULL">
+   <Speed FadeIn="2100" FadeOut="2100" Duration="0"/>
+   <FixtureVal ID="7">0,255</FixtureVal>
+  </Function>
+  <Function ID="83" Type="RGBMatrix" Name="PAR RUN" BlendMode="Mask">
+   <Tempo>Beats</Tempo>
+   <Speed FadeIn="250" FadeOut="250" Duration="3000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294967295</Color>
+   <ControlMode>Dimmer</ControlMode>
+   <FixtureGroup>1</FixtureGroup>
+   <Property Name="align" Value="Left"/>
+   <Property Name="orientation" Value="Horizontal"/>
+  </Function>
+  <Function ID="84" Type="RGBMatrix" Name="PAR ONE BY ONE" BlendMode="Mask">
+   <Tempo>Beats</Tempo>
+   <Speed FadeIn="250" FadeOut="250" Duration="3000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">One By One</Algorithm>
+   <Color Index="0">4294967295</Color>
+   <ControlMode>Dimmer</ControlMode>
+   <FixtureGroup>1</FixtureGroup>
+  </Function>
+  <Function ID="85" Type="RGBMatrix" Name="PAR EVEN/ODD">
+   <Tempo>Beats</Tempo>
+   <Speed FadeIn="125" FadeOut="125" Duration="3000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Even/Odd</Algorithm>
+   <Color Index="0">4294967295</Color>
+   <ControlMode>Dimmer</ControlMode>
+   <FixtureGroup>1</FixtureGroup>
+  </Function>
+  <Function ID="86" Type="RGBMatrix" Name="PAR STROBE">
+   <Speed FadeIn="0" FadeOut="0" Duration="3000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Strobe</Algorithm>
+   <Color Index="0">4294967295</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>1</FixtureGroup>
+   <Property Name="frequency" Value="4"/>
+  </Function>
+  <Monitor DisplayMode="0" ShowLabels="0">
+   <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
+   <ChannelStyle>0</ChannelStyle>
+   <ValueStyle>0</ValueStyle>
+   <Grid Width="5" Height="5" Depth="6" Units="0" POV="1"/>
+   <StageItem>0</StageItem>
+   <FxItem ID="0" XPos="312.898" YPos="1500" ZPos="1453.33"/>
+   <FxItem ID="1" InvertedPan="True" XPos="4317.4" YPos="1500" ZPos="1385.28"/>
+   <FxItem ID="2" InvertedPan="True" XPos="4438.01" YPos="1500" ZPos="622.3"/>
+   <FxItem ID="3" XPos="326.26" YPos="1500" ZPos="528.767"/>
+   <FxItem ID="4" XPos="600" YPos="2200" ZPos="250"/>
+   <FxItem ID="5" XPos="3300" YPos="2200" ZPos="250"/>
+   <FxItem ID="6" XPos="2351.68" YPos="1000" ZPos="5211.65"/>
+   <FxItem ID="7" XPos="1630.14" YPos="1000" ZPos="2111.71"/>
+   <FxItem ID="8" XPos="1950.82" YPos="1000" ZPos="3541.43"/>
+   <FxItem ID="9" XPos="648.048" YPos="1000" ZPos="3133.89"/>
+   <FxItem ID="10" XPos="1000" YPos="2200" ZPos="250"/>
+   <FxItem ID="11" XPos="1400" YPos="2200" ZPos="250"/>
+   <FxItem ID="12" XPos="1800" YPos="2200" ZPos="250"/>
+   <FxItem ID="13" XPos="2200" YPos="2200" ZPos="250"/>
+   <FxItem ID="14" XPos="3700" YPos="2200" ZPos="250"/>
+  </Monitor>
+ </Engine>
+ <VirtualConsole>
+  <Frame Caption="Main" ID="0">
+   <Appearance>
+    <Font>Roboto Condensed,16,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
+   </Appearance>
+   <WindowState Visible="True" X="0" Y="0" Width="1920" Height="908"/>
+   <AllowResize>False</AllowResize>
+   <ShowHeader>False</ShowHeader>
+   <ShowEnableButton>True</ShowEnableButton>
+   <Collapsed>False</Collapsed>
+   <Disabled>False</Disabled>
+   <XYPad Caption="FRONT LEFT POSITION" ID="69" InvertedAppearance="0">
+    <WindowState Visible="True" X="1013" Y="411" Width="356" Height="230"/>
+    <Appearance>
+     <Font>Roboto Condensed,31,-1,5,700,0,0,0,0,0,0,0,0,0,0,1</Font>
+    </Appearance>
+    <Fixture ID="0" Head="0"/>
+    <Window hMin="0" hMax="255" vMin="0" vMax="255"/>
+    <Pan Position="113.669">
+     <Input ID="0" Universe="3" Channel="20"/>
+    </Pan>
+    <Tilt Position="194.219">
+     <Input ID="2" Universe="3" Channel="19"/>
+    </Tilt>
+    <FloorPosition X="2.5" Y="0" Z="3"/>
+   </XYPad>
+   <Frame Caption="FLASH / STROBE" ID="14">
+    <WindowState Visible="True" X="518" Y="368" Width="299" Height="144"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>True</ShowHeader>
+    <ShowEnableButton>False</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="BACK WASH FLASH" ID="103">
+     <WindowState Visible="True" X="103" Y="28" Width="88" Height="103"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="82"/>
+     <Action Override="0" ForceLTP="0">Flash</Action>
+     <Input ID="0" Universe="2" Channel="164" LowerValue="234" UpperValue="234" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="STROBE" ID="16">
+     <WindowState Visible="True" X="198" Y="28" Width="88" Height="103"/>
+     <Appearance>
+      <BackgroundColor>4294907136</BackgroundColor>
+     </Appearance>
+     <Function ID="37"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="139" LowerValue="120" UpperValue="120" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="PARS FLASH" ID="102">
+     <WindowState Visible="True" X="8" Y="28" Width="88" Height="103"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294921471</BackgroundColor>
+     </Appearance>
+     <Function ID="81"/>
+     <Action Override="0" ForceLTP="0">Flash</Action>
+     <Input ID="0" Universe="2" Channel="137" LowerValue="104" UpperValue="104" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+   </Frame>
+   <SpeedDial Caption="CHASE SPEED" ID="18">
+    <WindowState Visible="True" X="11" Y="524" Width="155" Height="117"/>
+    <Visibility>644</Visibility>
+    <Time>0</Time>
+    <AbsoluteValue Minimum="0" Maximum="3000">
+     <Input ID="0" Universe="2" Channel="135" LowerValue="1" UpperValue="26" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+    </AbsoluteValue>
+    <Function FadeIn="0" FadeOut="0" Duration="6">37</Function>
+    <Function FadeIn="0" FadeOut="0" Duration="6">44</Function>
+    <Function FadeIn="0" FadeOut="0" Duration="6">65</Function>
+    <Function FadeIn="0" FadeOut="0" Duration="6">68</Function>
+    <Function FadeIn="0" FadeOut="0" Duration="6">83</Function>
+    <Function FadeIn="0" FadeOut="0" Duration="6">84</Function>
+    <Function FadeIn="0" FadeOut="0" Duration="6">85</Function>
+    <Function FadeIn="0" FadeOut="0" Duration="6">86</Function>
+   </SpeedDial>
+   <Button Caption="POS FRONT FL" ID="9">
+    <WindowState Visible="True" X="872" Y="526" Width="89" Height="60"/>
+    <Appearance>
+     <BackgroundColor>4282664004</BackgroundColor>
+    </Appearance>
+    <Function ID="25"/>
+    <Action>Toggle</Action>
+   </Button>
+   <SpeedDial Caption="FADE" ID="47">
+    <WindowState Visible="True" X="178" Y="524" Width="155" Height="117"/>
+    <Visibility>99</Visibility>
+    <Time>2100</Time>
+    <AbsoluteValue Minimum="0" Maximum="3000">
+     <Input ID="0" Universe="3" Channel="17"/>
+    </AbsoluteValue>
+    <Function FadeIn="6" FadeOut="6" Duration="0">10</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">11</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">12</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">13</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">14</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">15</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">16</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">45</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">46</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">47</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">48</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">49</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">50</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">51</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">60</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">61</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">62</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">63</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">64</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">81</Function>
+    <Function FadeIn="6" FadeOut="6" Duration="0">82</Function>
+   </SpeedDial>
+   <SoloFrame Caption="GOBOS" ID="55">
+    <WindowState Visible="True" X="828" Y="11" Width="172" Height="252"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>True</ShowHeader>
+    <ShowEnableButton>False</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="GOBO 1" ID="49">
+     <WindowState Visible="True" X="88" Y="28" Width="74" Height="45"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294967040</BackgroundColor>
+     </Appearance>
+     <Function ID="73"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="145" LowerValue="26" UpperValue="26" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="GOBO 2" ID="50">
+     <WindowState Visible="True" X="8" Y="80" Width="74" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4294921471</BackgroundColor>
+     </Appearance>
+     <Function ID="74"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="146" LowerValue="104" UpperValue="104" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="OPEN" ID="48">
+     <WindowState Visible="True" X="8" Y="28" Width="74" Height="45"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294967295</BackgroundColor>
+     </Appearance>
+     <Function ID="72"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="144" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="GOBO 5" ID="53">
+     <WindowState Visible="True" X="88" Y="132" Width="74" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4294901760</BackgroundColor>
+     </Appearance>
+     <Function ID="77"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="149" LowerValue="10" UpperValue="10" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="GOBO 4" ID="52">
+     <WindowState Visible="True" X="8" Y="132" Width="74" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4278255513</BackgroundColor>
+     </Appearance>
+     <Function ID="76"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="148" LowerValue="66" UpperValue="66" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="GOBO 6" ID="54">
+     <WindowState Visible="True" X="8" Y="184" Width="74" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4284045568</BackgroundColor>
+     </Appearance>
+     <Function ID="78"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="150" LowerValue="28" UpperValue="28" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="GOBO 3" ID="51">
+     <WindowState Visible="True" X="88" Y="80" Width="74" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4286185727</BackgroundColor>
+     </Appearance>
+     <Function ID="75"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="147" LowerValue="162" UpperValue="162" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+   </SoloFrame>
+   <SpeedDial Caption="BPM TAP" ID="70">
+    <WindowState Visible="True" X="541" Y="526" Width="210" Height="120" Z="4"/>
+    <Visibility>4</Visibility>
+    <Time>557</Time>
+    <ControlBPM>True</ControlBPM>
+    <AbsoluteValue Minimum="0" Maximum="10000"/>
+    <Input ID="1" Universe="2" Channel="135" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+   </SpeedDial>
+   <SpeedDial Caption="MOVE DURATION" ID="100">
+    <WindowState Visible="True" X="345" Y="524" Width="155" Height="117"/>
+    <Visibility>99</Visibility>
+    <Time>12666</Time>
+    <AbsoluteValue Minimum="0" Maximum="20000">
+     <Input ID="0" Universe="3" Channel="16"/>
+    </AbsoluteValue>
+    <Function FadeIn="0" FadeOut="0" Duration="6">1</Function>
+    <Function FadeIn="0" FadeOut="0" Duration="6">20</Function>
+    <Function FadeIn="0" FadeOut="0" Duration="6">21</Function>
+    <Function FadeIn="0" FadeOut="0" Duration="6">22</Function>
+   </SpeedDial>
+   <Button Caption="POS DRUMMER" ID="38">
+    <WindowState Visible="True" X="767" Y="526" Width="89" Height="60"/>
+    <Appearance>
+     <BackgroundColor>4282664004</BackgroundColor>
+    </Appearance>
+    <Function ID="26"/>
+    <Action>Toggle</Action>
+   </Button>
+   <Frame Caption="LEVELS" ID="37">
+    <WindowState Visible="True" X="1013" Y="11" Width="356" Height="388"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>True</ShowHeader>
+    <ShowEnableButton>False</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Slider Caption="RGB DIMMER" ID="68" WidgetStyle="Slider" InvertedAppearance="false" CatchValues="true">
+     <WindowState Visible="True" X="121" Y="26" Width="51" Height="351"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Input ID="0" Universe="2" Channel="54"/>
+     <SliderMode ValueDisplayStyle="Exact" Monitor="true">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="0">
+      <Channel Fixture="6">0</Channel>
+     </Level>
+    </Slider>
+    <Slider Caption="PARS" ID="32" WidgetStyle="Slider" InvertedAppearance="false" CatchValues="true">
+     <WindowState Visible="True" X="8" Y="28" Width="51" Height="351"/>
+     <Input ID="0" Universe="2" Channel="48"/>
+     <SliderMode ValueDisplayStyle="Percentage" Monitor="true">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="0">
+      <Channel Fixture="4">0</Channel>
+      <Channel Fixture="5">0</Channel>
+      <Channel Fixture="10">0</Channel>
+      <Channel Fixture="11">0</Channel>
+      <Channel Fixture="12">0</Channel>
+      <Channel Fixture="13">0</Channel>
+      <Channel Fixture="14">0</Channel>
+     </Level>
+    </Slider>
+    <Slider Caption="STROBE" ID="66" WidgetStyle="Slider" InvertedAppearance="false" CatchValues="true">
+     <WindowState Visible="True" X="175" Y="26" Width="51" Height="351"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Input ID="0" Universe="2" Channel="55"/>
+     <SliderMode ValueDisplayStyle="Exact" Monitor="true">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="0">
+      <Channel Fixture="0">4</Channel>
+      <Channel Fixture="1">4</Channel>
+      <Channel Fixture="2">4</Channel>
+      <Channel Fixture="3">4</Channel>
+      <Channel Fixture="4">4</Channel>
+      <Channel Fixture="5">4</Channel>
+      <Channel Fixture="10">4</Channel>
+      <Channel Fixture="11">4</Channel>
+      <Channel Fixture="12">4</Channel>
+      <Channel Fixture="13">4</Channel>
+      <Channel Fixture="14">4</Channel>
+     </Level>
+    </Slider>
+    <Slider Caption="MASTER" ID="36" WidgetStyle="Slider" InvertedAppearance="false" CatchValues="true">
+     <WindowState Visible="True" X="229" Y="26" Width="51" Height="351"/>
+     <Input ID="0" Universe="2" Channel="56"/>
+     <SliderMode ValueDisplayStyle="Percentage">GrandMaster</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="255"/>
+    </Slider>
+    <Slider Caption="MOVERS" ID="33" WidgetStyle="Slider" InvertedAppearance="false" CatchValues="true">
+     <WindowState Visible="True" X="65" Y="28" Width="51" Height="351"/>
+     <Input ID="0" Universe="2" Channel="49"/>
+     <SliderMode ValueDisplayStyle="Percentage" Monitor="true">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="0">
+      <Channel Fixture="0">5</Channel>
+      <Channel Fixture="1">5</Channel>
+      <Channel Fixture="2">5</Channel>
+      <Channel Fixture="3">5</Channel>
+     </Level>
+    </Slider>
+   </Frame>
+   <SoloFrame Caption="PAR CHASES" ID="108">
+    <WindowState Visible="True" X="11" Y="368" Width="495" Height="144"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>True</ShowHeader>
+    <ShowEnableButton>False</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="EVEN/ODD" ID="106">
+     <WindowState Visible="True" X="169" Y="80" Width="155" Height="45"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4278241400</BackgroundColor>
+     </Appearance>
+     <Function ID="85"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="142" LowerValue="154" UpperValue="154" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="PAR FADE" ID="101">
+     <WindowState Visible="True" X="169" Y="28" Width="155" Height="45"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294967040</BackgroundColor>
+     </Appearance>
+     <Function ID="79"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="138" LowerValue="26" UpperValue="26" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="RUN" ID="104">
+     <WindowState Visible="True" X="331" Y="28" Width="155" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4294901900</BackgroundColor>
+     </Appearance>
+     <Function ID="83"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="140" LowerValue="190" UpperValue="190" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="COLOUR CHASE" ID="15">
+     <WindowState Visible="True" X="8" Y="28" Width="155" Height="45"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294921471</BackgroundColor>
+     </Appearance>
+     <Function ID="34"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="136" LowerValue="104" UpperValue="104" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="PAR STROBE" ID="107">
+     <WindowState Visible="True" X="331" Y="80" Width="155" Height="45"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294967295</BackgroundColor>
+     </Appearance>
+     <Function ID="86"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="143" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="ONE BY ONE" ID="105">
+     <WindowState Visible="True" X="8" Y="80" Width="155" Height="45"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4278236415</BackgroundColor>
+     </Appearance>
+     <Function ID="84"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="141" LowerValue="74" UpperValue="74" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+   </SoloFrame>
+   <Button Caption="FRONT GLOW" ID="0">
+    <WindowState Visible="True" X="828" Y="285" Width="84" Height="84"/>
+    <Appearance>
+     <BackgroundColor>4282664004</BackgroundColor>
+    </Appearance>
+    <Function ID="24"/>
+    <Action>Toggle</Action>
+   </Button>
+   <SoloFrame Caption="CHRISTMAS LOOKS" ID="1">
+    <WindowState Visible="True" X="11" Y="11" Width="806" Height="189"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>True</ShowHeader>
+    <ShowEnableButton>False</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="HOUSE" ID="2">
+     <WindowState Visible="True" X="8" Y="28" Width="92" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4294923264</BackgroundColor>
+     </Appearance>
+     <Function ID="10"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="184" LowerValue="18" UpperValue="18" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="FRESH SNOW" ID="43">
+     <WindowState Visible="True" X="302" Y="132" Width="92" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4282739602</BackgroundColor>
+     </Appearance>
+     <Function ID="63"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="171" LowerValue="100" UpperValue="100" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="ROCK" ID="24">
+     <WindowState Visible="True" X="8" Y="80" Width="92" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4294921292</BackgroundColor>
+     </Appearance>
+     <Function ID="45"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="176" LowerValue="8" UpperValue="8" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="ENCORE" ID="29">
+     <WindowState Visible="True" X="497" Y="80" Width="92" Height="45"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294934272</BackgroundColor>
+     </Appearance>
+     <Function ID="50"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="181" LowerValue="192" UpperValue="192" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="HOLLY MIX" ID="44">
+     <WindowState Visible="True" X="400" Y="132" Width="92" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4286133306</BackgroundColor>
+     </Appearance>
+     <Function ID="64"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="172" LowerValue="114" UpperValue="114" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="WHITE OUT" ID="8">
+     <WindowState Visible="True" X="596" Y="28" Width="92" Height="45"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294967295</BackgroundColor>
+     </Appearance>
+     <Function ID="16"/>
+     <Action Override="0" ForceLTP="0">Flash</Action>
+     <Input ID="0" Universe="2" Channel="190" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="CANDY CANE" ID="46">
+     <WindowState Visible="True" X="596" Y="132" Width="92" Height="45"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4293565596</BackgroundColor>
+     </Appearance>
+     <Function ID="68"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="174" LowerValue="104" UpperValue="104" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="SUNSET" ID="27">
+     <WindowState Visible="True" X="302" Y="80" Width="92" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4294920704</BackgroundColor>
+     </Appearance>
+     <Function ID="48"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="179" LowerValue="168" UpperValue="168" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="HOLLY RED" ID="40">
+     <WindowState Visible="True" X="8" Y="132" Width="92" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4289599268</BackgroundColor>
+     </Appearance>
+     <Function ID="60"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="168" LowerValue="10" UpperValue="10" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="TREE LIGHTS" ID="45">
+     <WindowState Visible="True" X="497" Y="132" Width="92" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4286600992</BackgroundColor>
+     </Appearance>
+     <Function ID="65"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="173" LowerValue="96" UpperValue="96" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="EVERGREEN" ID="41">
+     <WindowState Visible="True" X="106" Y="132" Width="92" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4279722041</BackgroundColor>
+     </Appearance>
+     <Function ID="61"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="169" LowerValue="106" UpperValue="106" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="PARTY" ID="7">
+     <WindowState Visible="True" X="497" Y="28" Width="92" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4294901760</BackgroundColor>
+     </Appearance>
+     <Function ID="15"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="189" LowerValue="10" UpperValue="10" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="OCEAN" ID="25">
+     <WindowState Visible="True" X="106" Y="80" Width="92" Height="45"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4278255513</BackgroundColor>
+     </Appearance>
+     <Function ID="46"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="177" LowerValue="66" UpperValue="66" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="CANDLELIGHT" ID="42">
+     <WindowState Visible="True" X="204" Y="132" Width="92" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4288241664</BackgroundColor>
+     </Appearance>
+     <Function ID="62"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="170" LowerValue="162" UpperValue="162" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="BLINDER" ID="28">
+     <WindowState Visible="True" X="400" Y="80" Width="92" Height="45"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294967295</BackgroundColor>
+     </Appearance>
+     <Function ID="49"/>
+     <Action Override="0" ForceLTP="0">Flash</Action>
+     <Input ID="0" Universe="2" Channel="180" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="COLOUR CHILL" ID="6">
+     <WindowState Visible="True" X="400" Y="28" Width="92" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4294902015</BackgroundColor>
+     </Appearance>
+     <Function ID="14"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="188" LowerValue="106" UpperValue="106" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="WALKOUT" ID="30">
+     <WindowState Visible="True" X="596" Y="80" Width="92" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4280752896</BackgroundColor>
+     </Appearance>
+     <Function ID="51"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="182" LowerValue="22" UpperValue="22" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="MC / HOST" ID="4">
+     <WindowState Visible="True" X="204" Y="28" Width="92" Height="45"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294967295</BackgroundColor>
+     </Appearance>
+     <Function ID="12"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="186" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="ACOUSTIC" ID="5">
+     <WindowState Visible="True" X="302" Y="28" Width="92" Height="45"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294950252</BackgroundColor>
+     </Appearance>
+     <Function ID="13"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="187" LowerValue="16" UpperValue="16" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="PURPLE HAZE" ID="26">
+     <WindowState Visible="True" X="204" Y="80" Width="92" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4286185727</BackgroundColor>
+     </Appearance>
+     <Function ID="47"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="178" LowerValue="162" UpperValue="162" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="STOP ALL" ID="17">
+     <WindowState Visible="True" X="693" Y="28" Width="92" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4294914867</BackgroundColor>
+     </Appearance>
+     <Function ID="4294967295"/>
+     <Action>StopAll</Action>
+     <Input ID="0" Universe="2" Channel="191" LowerValue="8" UpperValue="8" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="CHANGEOVER" ID="3">
+     <WindowState Visible="True" X="106" Y="28" Width="92" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4278212095</BackgroundColor>
+     </Appearance>
+     <Function ID="11"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="185" LowerValue="82" UpperValue="82" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+   </SoloFrame>
+   <SoloFrame Caption="POSITION" ID="19">
+    <WindowState Visible="True" X="518" Y="212" Width="299" Height="144"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>True</ShowHeader>
+    <ShowEnableButton>False</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="WIDE BAND" ID="21">
+     <WindowState Visible="True" X="152" Y="28" Width="137" Height="45"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294967040</BackgroundColor>
+     </Appearance>
+     <Function ID="41"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="161" LowerValue="26" UpperValue="26" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="BACKLINE" ID="22">
+     <WindowState Visible="True" X="8" Y="80" Width="137" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4284045568</BackgroundColor>
+     </Appearance>
+     <Function ID="42"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="162" LowerValue="28" UpperValue="28" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="FRONT SPOT" ID="20">
+     <WindowState Visible="True" X="8" Y="28" Width="137" Height="45"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294967116</BackgroundColor>
+     </Appearance>
+     <Function ID="40"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="160" LowerValue="24" UpperValue="24" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="CROWD" ID="23">
+     <WindowState Visible="True" X="152" Y="80" Width="137" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4279834880</BackgroundColor>
+     </Appearance>
+     <Function ID="43"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="163" LowerValue="30" UpperValue="30" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+   </SoloFrame>
+   <SoloFrame Caption="MOVEMENT" ID="10">
+    <WindowState Visible="True" X="11" Y="212" Width="495" Height="144"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>True</ShowHeader>
+    <ShowEnableButton>False</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="Ceiling circle" ID="34">
+     <WindowState Visible="True" X="169" Y="80" Width="155" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="1"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="156" LowerValue="234" UpperValue="234" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="CROWD SWEEP" ID="31">
+     <WindowState Visible="True" X="8" Y="80" Width="155" Height="45"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4278255385</BackgroundColor>
+     </Appearance>
+     <Function ID="44"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="155" LowerValue="50" UpperValue="50" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="PARTY CIRCLE" ID="13">
+     <WindowState Visible="True" X="331" Y="28" Width="155" Height="45"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4283760384</BackgroundColor>
+     </Appearance>
+     <Function ID="22"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="154" LowerValue="34" UpperValue="34" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="Circle Relative" ID="35">
+     <WindowState Visible="True" X="331" Y="80" Width="155" Height="45"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="19"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="157" LowerValue="234" UpperValue="234" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="SLOW CIRCLE" ID="11">
+     <WindowState Visible="True" X="8" Y="28" Width="155" Height="45"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4278255360</BackgroundColor>
+     </Appearance>
+     <Function ID="20"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="152" LowerValue="42" UpperValue="42" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+    <Button Caption="SWEEP" ID="12">
+     <WindowState Visible="True" X="169" Y="28" Width="155" Height="45"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4278255445</BackgroundColor>
+     </Appearance>
+     <Function ID="21"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="2" Channel="153" LowerValue="58" UpperValue="58" LowerParams="6" UpperParams="9" MonitorParams="6"/>
+    </Button>
+   </SoloFrame>
+  </Frame>
+ </VirtualConsole>
+</Workspace>
